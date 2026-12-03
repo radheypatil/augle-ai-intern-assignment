@@ -13,6 +13,9 @@ import hashlib
 import json
 import math
 import os
+import re
+
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -20,9 +23,11 @@ from typing import Any, Dict, List, Optional, Tuple
 import faiss
 import joblib
 import numpy as np
+import torch
 from openai import OpenAI
 from sklearn.decomposition import TruncatedSVD
 from sklearn.feature_extraction.text import TfidfVectorizer
+from transformers import AutoModelForCausalLM, AutoTokenizer
 
 
 def _file_sha256(path: Path) -> str:
@@ -667,23 +672,85 @@ OPENAI_TOOL_DEFINITIONS: List[Dict[str, Any]] = [
 ]
 
 
+class LocalTransformersChatBackend:
+    """Free offline/local tool-calling chat backend using HuggingFace Transformers."""
+
+    def __init__(self, model_id: str = "Qwen/Qwen2.5-1.5B-Instruct", max_new_tokens: int = 450) -> None:
+        self.model_id = model_id
+        self.max_new_tokens = max_new_tokens
+        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        dtype = torch.float16 if self.device.type == "cuda" else torch.float32
+        print(f"Loading free local LLM '{model_id}' on {self.device}...")
+        self.tokenizer = AutoTokenizer.from_pretrained(model_id)
+        self.model = AutoModelForCausalLM.from_pretrained(model_id, dtype=dtype).to(self.device)
+        self.model.eval()
+
+    @staticmethod
+    def _extract_tool_calls(raw_text: str) -> Tuple[str, List[Dict[str, Any]]]:
+        pattern = re.compile(r"<tool_call>\s*(\{.*?\})\s*</tool_call>", re.DOTALL)
+        calls: List[Dict[str, Any]] = []
+        for match in pattern.finditer(raw_text):
+            try:
+                payload = json.loads(match.group(1))
+                name = str(payload.get("name", "")).strip()
+                args = payload.get("arguments", {})
+                if isinstance(args, str):
+                    args = json.loads(args) if args.strip() else {}
+                if name:
+                    calls.append({"name": name, "arguments": args if isinstance(args, dict) else {}})
+            except json.JSONDecodeError:
+                continue
+        clean_text = pattern.sub("", raw_text).strip()
+        return clean_text, calls
+
+    def generate(
+        self,
+        messages: List[Dict[str, Any]],
+        tools: List[Dict[str, Any]],
+    ) -> Tuple[str, List[Dict[str, Any]]]:
+        prompt = self.tokenizer.apply_chat_template(
+            messages,
+            tools=tools,
+            tokenize=False,
+            add_generation_prompt=True,
+        )
+        encoded = self.tokenizer(prompt, return_tensors="pt").to(self.device)
+        with torch.inference_mode():
+            out_ids = self.model.generate(
+                **encoded,
+                max_new_tokens=self.max_new_tokens,
+                do_sample=False,
+                pad_token_id=self.tokenizer.eos_token_id,
+            )
+        new_tokens = out_ids[0][encoded["input_ids"].shape[1] :]
+        decoded = self.tokenizer.decode(new_tokens, skip_special_tokens=True)
+        return self._extract_tool_calls(decoded)
+
+
 class AgenticDataAuditor:
-    """RAG + Function-Calling auditor for COCO datasets and PyTorch training logs."""
+    """RAG + Function-Calling auditor supporting free local LLM or OpenAI API."""
 
     def __init__(
         self,
-        client: OpenAI,
         vector_store: FaissAuditVectorStore,
         toolkit: AuditToolkit,
+        llm_backend: str = "local",
+        client: Optional[OpenAI] = None,
         chat_model: str = "gpt-4o-mini",
+        local_backend: Optional[LocalTransformersChatBackend] = None,
     ) -> None:
-        self.client = client
         self.vector_store = vector_store
         self.toolkit = toolkit
+        self.llm_backend = llm_backend
+        self.client = client
         self.chat_model = chat_model
+        self.local_backend = local_backend
 
-    def _dispatch_tool(self, name: str, raw_args: str) -> str:
-        args = json.loads(raw_args) if raw_args else {}
+    def _dispatch_tool(self, name: str, raw_args: str | Dict[str, Any]) -> str:
+        if isinstance(raw_args, dict):
+            args = raw_args
+        else:
+            args = json.loads(raw_args) if raw_args else {}
         if name == "compute_bbox_area_audit":
             res = self.toolkit.compute_bbox_area_audit(**args)
         elif name == "analyze_class_imbalance":
@@ -696,8 +763,8 @@ class AgenticDataAuditor:
             res = {"error": f"Unknown tool: {name}"}
         return json.dumps(res, indent=2)
 
-    def ask(self, query: str, top_k: int = 6, max_tool_rounds: int = 6) -> Dict[str, Any]:
-        """Run RAG retrieval followed by multi-turn OpenAI function calling."""
+    def ask(self, query: str, top_k: int = 5, max_tool_rounds: int = 5) -> Dict[str, Any]:
+        """Run RAG retrieval followed by multi-turn function calling."""
         retrieved = self.vector_store.retrieve(query, top_k=top_k)
         context_blocks = [
             f"[{chunk['chunk_id']} | score={score:.3f} | section={chunk['section']}]\n{chunk['text']}"
@@ -706,14 +773,15 @@ class AgenticDataAuditor:
         rag_context = "\n\n---\n\n".join(context_blocks)
 
         system_prompt = (
-            "You are an expert ML Data Quality & Vision Training Auditor. "
-            "Answer the user's question by grounding your analysis in BOTH:\n"
-            "1. The retrieved RAG chunks from the COCO annotation JSON and training metrics log "
-            "(cite chunk IDs like [coco_global_summary] or [coco_images_...] when referencing them).\n"
-            "2. Exact calculations obtained via your Python analysis tools—always call the relevant "
-            "tool(s) when computing bounding box areas, detecting small/anomalous boxes, measuring "
-            "class imbalance, inspecting specific images, or auditing training metrics.\n"
-            "Be concise, quantitative, and cite concrete numbers and actionable recommendations."
+            "You are a precise ML Data Quality & Vision Training Auditor.\n"
+            "You MUST select the exact matching tool(s) before answering:\n"
+            "- Bounding box areas, small boxes, or out-of-bounds checks -> call `compute_bbox_area_audit`.\n"
+            "- Details of a specific image_id or file_name -> call `inspect_image_annotations`.\n"
+            "- Category counts, shares, or class imbalance -> call `analyze_class_imbalance`.\n"
+            "- Training/val loss, IoU, accuracy, LR, or early stopping -> call `analyze_training_metrics`.\n"
+            "You may call multiple tools in sequence if the query covers multiple topics.\n"
+            "STRICT RULE: Report ONLY exact numbers returned by your tools and retrieved RAG chunks "
+            "(cite chunk IDs like [coco_global_summary] or [train_end_summary]). Never invent numbers."
         )
 
         messages: List[Dict[str, Any]] = [
@@ -729,61 +797,114 @@ class AgenticDataAuditor:
 
         tool_trace: List[Dict[str, Any]] = []
         for _ in range(max_tool_rounds):
-            resp = self.client.chat.completions.create(
-                model=self.chat_model,
-                messages=messages,
-                tools=OPENAI_TOOL_DEFINITIONS,
-                tool_choice="auto",
-                temperature=0.1,
-            )
-            msg = resp.choices[0].message
-
-            assistant_entry: Dict[str, Any] = {
-                "role": "assistant",
-                "content": msg.content or "",
-            }
-            if msg.tool_calls:
-                assistant_entry["tool_calls"] = [
-                    {
-                        "id": tc.id,
-                        "type": "function",
-                        "function": {
-                            "name": tc.function.name,
-                            "arguments": tc.function.arguments,
-                        },
-                    }
-                    for tc in msg.tool_calls
-                ]
-            messages.append(assistant_entry)
-
-            if not msg.tool_calls:
-                return {
-                    "query": query,
-                    "retrieved_chunks": [
-                        {"chunk_id": c["chunk_id"], "score": round(s, 4)} for s, c in retrieved
-                    ],
-                    "tool_calls": tool_trace,
-                    "answer": msg.content or "",
+            if self.llm_backend == "local":
+                assert self.local_backend is not None
+                clean_text, parsed_calls = self.local_backend.generate(
+                    messages=messages,
+                    tools=OPENAI_TOOL_DEFINITIONS,
+                )
+                assistant_entry: Dict[str, Any] = {
+                    "role": "assistant",
+                    "content": clean_text,
                 }
+                if parsed_calls:
+                    assistant_entry["tool_calls"] = [
+                        {
+                            "type": "function",
+                            "function": {
+                                "name": tc["name"],
+                                "arguments": tc["arguments"],
+                            },
+                        }
+                        for tc in parsed_calls
+                    ]
+                messages.append(assistant_entry)
 
-            for tc in msg.tool_calls:
-                t_name = tc.function.name
-                t_args = tc.function.arguments
-                t_result = self._dispatch_tool(t_name, t_args)
-                tool_trace.append(
-                    {
-                        "tool": t_name,
-                        "arguments": json.loads(t_args) if t_args else {},
-                        "result_preview": t_result[:600] + ("..." if len(t_result) > 600 else ""),
+                if not parsed_calls:
+                    return {
+                        "query": query,
+                        "retrieved_chunks": [
+                            {"chunk_id": c["chunk_id"], "score": round(s, 4)} for s, c in retrieved
+                        ],
+                        "tool_calls": tool_trace,
+                        "answer": clean_text,
                     }
+
+                for tc in parsed_calls:
+                    t_name = tc["name"]
+                    t_args = tc["arguments"]
+                    t_result = self._dispatch_tool(t_name, t_args)
+                    tool_trace.append(
+                        {
+                            "tool": t_name,
+                            "arguments": t_args,
+                            "result_preview": t_result[:600] + ("..." if len(t_result) > 600 else ""),
+                        }
+                    )
+                    messages.append(
+                        {
+                            "role": "tool",
+                            "name": t_name,
+                            "content": t_result,
+                        }
+                    )
+            else:
+                assert self.client is not None
+                resp = self.client.chat.completions.create(
+                    model=self.chat_model,
+                    messages=messages,
+                    tools=OPENAI_TOOL_DEFINITIONS,
+                    tool_choice="auto",
+                    temperature=0.1,
                 )
-                messages.append(
-                    {
-                        "role": "tool",
-                        "tool_call_id": tc.id,
-                        "content": t_result,
+                msg = resp.choices[0].message
+
+                assistant_entry = {
+                    "role": "assistant",
+                    "content": msg.content or "",
+                }
+                if msg.tool_calls:
+                    assistant_entry["tool_calls"] = [
+                        {
+                            "id": tc.id,
+                            "type": "function",
+                            "function": {
+                                "name": tc.function.name,
+                                "arguments": tc.function.arguments,
+                            },
+                        }
+                        for tc in msg.tool_calls
+                    ]
+                messages.append(assistant_entry)
+
+                if not msg.tool_calls:
+                    return {
+                        "query": query,
+                        "retrieved_chunks": [
+                            {"chunk_id": c["chunk_id"], "score": round(s, 4)} for s, c in retrieved
+                        ],
+                        "tool_calls": tool_trace,
+                        "answer": msg.content or "",
                     }
-                )
+
+                for tc in msg.tool_calls:
+                    t_name = tc.function.name
+                    t_args = tc.function.arguments
+                    t_result = self._dispatch_tool(t_name, t_args)
+                    tool_trace.append(
+                        {
+                            "tool": t_name,
+                            "arguments": json.loads(t_args) if t_args else {},
+                            "result_preview": t_result[:600] + ("..." if len(t_result) > 600 else ""),
+                        }
+                    )
+                    messages.append(
+                        {
+                            "role": "tool",
+                            "tool_call_id": tc.id,
+                            "content": t_result,
+                        }
+                    )
 
         return {
             "query": query,
@@ -807,9 +928,10 @@ DEMO_QUERIES: List[str] = [
         "concrete sampling or loss-weighting adjustments."
     ),
     (
-        "Scenario 3 (Dataset Health vs Training Convergence): Correlate the dataset's class "
-        "imbalance and small-box characteristics with the Phase 2 PyTorch training metrics log "
-        "(loss convergence, validation IoU, classification accuracy, LR schedule, and early stopping)."
+        "Scenario 3 (Dataset Health vs Training Convergence): Inspect the Phase 2 PyTorch "
+        "training metrics log (loss convergence, validation IoU, classification accuracy, "
+        "LR schedule, and early stopping status) and correlate them with the dataset's "
+        "class imbalance."
     ),
 ]
 
@@ -821,13 +943,21 @@ def main() -> None:
     parser.add_argument("--annotations", type=str, default="data/annotations.json")
     parser.add_argument("--metrics-log", type=str, default="outputs/training_metrics.log")
     parser.add_argument("--vector-store-dir", type=str, default="outputs/vector_store")
+    parser.add_argument(
+        "--llm-backend",
+        type=str,
+        choices=["local", "openai"],
+        default="local",
+        help="LLM backend for RAG + tool calling ('local' free HuggingFace Qwen2.5 or 'openai').",
+    )
+    parser.add_argument("--local-model", type=str, default="Qwen/Qwen2.5-1.5B-Instruct")
     parser.add_argument("--chat-model", type=str, default="gpt-4o-mini")
     parser.add_argument(
         "--embed-backend",
         type=str,
-        choices=["openai", "local"],
-        default="openai",
-        help="Embedding backend for FAISS indexing (openai or offline local TF-IDF+SVD).",
+        choices=["auto", "openai", "local"],
+        default="auto",
+        help="Embedding backend for FAISS indexing ('auto' matches --llm-backend).",
     )
     parser.add_argument("--embed-model", type=str, default="text-embedding-3-small")
     parser.add_argument("--rebuild-index", action="store_true")
@@ -835,7 +965,7 @@ def main() -> None:
     parser.add_argument(
         "--verify-local",
         action="store_true",
-        help="Run local FAISS retrieval + Python audit tool verification without calling OpenAI.",
+        help="Run local FAISS retrieval + Python audit tool verification without loading an LLM.",
     )
     parser.add_argument("--query", type=str, default=None, help="Single audit question.")
     parser.add_argument("--interactive", action="store_true", help="Interactive audit loop.")
@@ -852,8 +982,16 @@ def main() -> None:
     )
     fingerprint = hashlib.sha256(fp_input.encode("utf-8")).hexdigest()
 
-    embed_backend = "local" if args.verify_local else args.embed_backend
-    needs_openai = (not args.verify_local) and (args.demo or args.query or args.interactive or embed_backend == "openai")
+    if args.verify_local:
+        embed_backend = "local"
+    elif args.embed_backend == "auto":
+        embed_backend = "local" if args.llm_backend == "local" else "openai"
+    else:
+        embed_backend = args.embed_backend
+
+    needs_openai = (not args.verify_local) and (
+        args.llm_backend == "openai" or embed_backend == "openai"
+    )
     if needs_openai and not os.environ.get("OPENAI_API_KEY"):
         raise EnvironmentError("OPENAI_API_KEY environment variable is required for OpenAI calls.")
 
@@ -906,9 +1044,18 @@ def main() -> None:
         Path("outputs/local_audit_verification.txt").write_text(report, encoding="utf-8")
         return
 
-    assert client is not None
+    local_backend = (
+        LocalTransformersChatBackend(model_id=args.local_model)
+        if args.llm_backend == "local"
+        else None
+    )
     auditor = AgenticDataAuditor(
-        client=client, vector_store=vector_store, toolkit=toolkit, chat_model=args.chat_model
+        vector_store=vector_store,
+        toolkit=toolkit,
+        llm_backend=args.llm_backend,
+        client=client,
+        chat_model=args.chat_model,
+        local_backend=local_backend,
     )
 
     if args.demo:

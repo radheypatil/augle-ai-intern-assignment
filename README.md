@@ -11,7 +11,7 @@ End-to-end AI/ML engineering pipeline for **Printed Circuit Board (PCB)** image 
 | [collect_and_annotate.py](collect_and_annotate.py) | Playwright Chromium scraper (`>=150` high-resolution circuit board images) and zero-shot Grounding DINO (+ optional SAM) annotator with strict COCO JSON validation. |
 | [dataset.py](dataset.py) | Scratch-built PyTorch `Dataset` & `DataLoader` (`CircuitBoardCocoDataset`), COCO JSON schema/bounds validator, and synchronized OpenCV letterbox/affine preprocessing pipeline. |
 | [train.py](train.py) | Scratch-built `PCBResidualFPNDetector` CNN (`2,496,682` params), custom GIoU + Focal + Label-Smoothed Cross-Entropy loss, manual training loop, `CosineAnnealingLR`, `EarlyStopping`, and TensorBoard tracking. |
-| [llm_auditor.py](llm_auditor.py) | RAG + OpenAI Function-Calling Data Auditor indexing COCO JSON and `training_metrics.log` in FAISS (`IndexFlatIP`) with 4 custom Python audit tools (`--demo`, `--query`, `--interactive`, `--verify-local`). |
+| [llm_auditor.py](llm_auditor.py) | RAG + Function-Calling Data Auditor indexing COCO JSON and `training_metrics.log` in FAISS (`IndexFlatIP`) with 4 custom Python audit tools; defaults to free local `Qwen/Qwen2.5-1.5B-Instruct` + local TF-IDF/SVD embeddings (also supports optional `--llm-backend openai`). |
 | [requirements.txt](requirements.txt) | Exact `==` pinned versions of every Python dependency. |
 | [README.md](README.md) | Setup guide, mathematical & architectural justification, and logged end-to-end demo outputs. |
 
@@ -21,7 +21,7 @@ End-to-end AI/ML engineering pipeline for **Printed Circuit Board (PCB)** image 
 
 ### Prerequisites
 - Python `3.13`
-- An `OPENAI_API_KEY` environment variable (required for live OpenAI embeddings and function calling in `llm_auditor.py --demo`).
+- No paid API key is required for default execution (`llm_auditor.py` defaults to free local `Qwen/Qwen2.5-1.5B-Instruct` + local FAISS embeddings). An `OPENAI_API_KEY` is only needed if you explicitly pass `--llm-backend openai`.
 
 ### Installation
 
@@ -54,12 +54,15 @@ python train.py --epochs 10 --batch-size 8 --img-size 384 --patience 5
 # tensorboard --logdir outputs/tensorboard
 
 # Phase 3: Run Agentic RAG Data Auditor
-# (A) Offline FAISS retrieval + Python audit tools verification:
+# (A) Free local Qwen2.5-1.5B-Instruct + FAISS RAG + multi-turn tool calling (default, no API key needed):
+python llm_auditor.py --demo
+
+# (B) Fast deterministic FAISS retrieval + Python audit tools verification (no LLM generation):
 python llm_auditor.py --verify-local
 
-# (B) Live OpenAI RAG + multi-turn Function Calling demo (requires valid OPENAI_API_KEY):
-$env:OPENAI_API_KEY = "sk-..."
-python llm_auditor.py --demo
+# (C) Optional OpenAI backend (if you have an OpenAI API key):
+# $env:OPENAI_API_KEY = "sk-..."
+# python llm_auditor.py --llm-backend openai --demo --rebuild-index
 ```
 
 ---
@@ -124,31 +127,35 @@ Epoch 10/10 | train_loss=4.5221 | val_loss=5.2496 | val_iou=0.407 | val_cls_acc=
 Training complete. TensorBoard logs: outputs\tensorboard | Metrics log: outputs\training_metrics.log
 ```
 
-### Phase 3: Agentic RAG Data Auditor Verification
-Command: `.\.venv\Scripts\python.exe llm_auditor.py --verify-local` (full output saved in `outputs/local_audit_verification.txt`):
+### Phase 3: Agentic RAG Data Auditor (Free Local LLM + Tool Calling)
+Command: `.\.venv\Scripts\python.exe -u llm_auditor.py --demo` (full transcript saved in [outputs/auditor_demo_log.txt](outputs/auditor_demo_log.txt)):
 ```text
 Vector store ready (local): 42 chunks indexed in outputs\vector_store.
-================================================================================
-LOCAL VERIFICATION QUERY 1: Scenario 1 (Bounding Box Area & Anomaly Audit)...
-TOP RETRIEVED CHUNKS: [{"chunk_id": "coco_global_summary", "score": 0.7609}, {"chunk_id": "coco_category_5", "score": 0.5567}, {"chunk_id": "coco_category_4", "score": 0.5353}, {"chunk_id": "coco_category_3", "score": 0.4656}]
-TOOL compute_bbox_area_audit:
-  total_annotations: 428 | suspiciously_small_count: 4 (0.93%, all in 'connector')
-  out_of_bounds_count: 0 | bbox_area_mismatch_count: 0
-  smallest box: ann_id=420 in pcb_0151.jpg (image_id=151, area_px=7278.74, relative_area_pct=0.4766%)
-TOOL inspect_image_annotations(image_id=151):
-  6 annotations in pcb_0151.jpg (1320x1157), including overlapping 'circuit board'/'microchip' boxes and two 0.48% area 'connector' boxes.
-================================================================================
-LOCAL VERIFICATION QUERY 2: Scenario 2 (Class Imbalance Audit)...
-TOP RETRIEVED CHUNKS: [{"chunk_id": "coco_category_1", "score": 0.6926}, {"chunk_id": "coco_category_5", "score": 0.5914}, {"chunk_id": "coco_category_4", "score": 0.5594}, {"chunk_id": "coco_images_61_65", "score": 0.5305}]
-TOOL analyze_class_imbalance:
-  imbalance_ratio_max_over_min: 10.05 (HIGH severity) | normalized_shannon_entropy: 0.7941
-  Counts: circuit board=201 (46.96%), microchip=131 (30.61%), capacitor=52 (12.15%), connector=24 (5.61%), resistor=20 (4.67%)
-================================================================================
-LOCAL VERIFICATION QUERY 3: Scenario 3 (Dataset Health vs Training Convergence)...
-TOP RETRIEVED CHUNKS: [{"chunk_id": "train_end_summary", "score": 0.8503}, {"chunk_id": "train_config", "score": 0.4746}, {"chunk_id": "train_epochs_5_8", "score": 0.3559}, {"chunk_id": "train_epochs_1_4", "score": 0.3151}]
-TOOL analyze_training_metrics:
-  best_epoch: 10 | val_total_loss: 5.2496 | val_mean_iou: 0.4067 | val_cls_acc: 0.411 | val_precision_50: 0.5385 | val_recall_50: 0.1628
-  generalization_gap_val_minus_train: 0.7275 | stopped_early: false
-```
+Loading free local LLM 'Qwen/Qwen2.5-1.5B-Instruct' on cpu...
 
-> **Note on OpenAI API Execution:** Running `python llm_auditor.py --demo` in this environment returned `openai.AuthenticationError (401)` because the active `OPENAI_API_KEY` environment variable is a placeholder (`sk-proj-...here`). Replace it with a valid OpenAI API key and run `python llm_auditor.py --demo` to generate the full GPT-4o-mini multi-turn function-calling transcript in `outputs/auditor_demo_log.txt`.
+================================================================================
+DEMO QUERY 1: Scenario 1 (Bounding Box Area & Anomaly Audit)...
+RETRIEVED CHUNKS: [{'chunk_id': 'coco_global_summary', 'score': 0.7609}, {'chunk_id': 'coco_category_5', 'score': 0.5567}, {'chunk_id': 'coco_category_4', 'score': 0.5353}, {'chunk_id': 'coco_category_3', 'score': 0.4656}, {'chunk_id': 'coco_category_2', 'score': 0.4462}]
+TOOL CALLS EXECUTED (2):
+  1. compute_bbox_area_audit(small_area_px_threshold=1024, small_rel_area_threshold=0.005, top_n=12)
+     -> total_annotations=428, suspiciously_small_count=4 (0.93%, all in 'connector'), out_of_bounds_count=0, min=7278.74 px^2
+  2. inspect_image_annotations(image_id=1, file_name="pcb_0001.jpg")
+     -> 4 annotations in pcb_0001.jpg (1156x916)
+AUDITOR RESPONSE:
+  Identifies 4 suspiciously small bounding boxes (<0.5% image area) in category 'connector' (smallest 7278.74 px²), 0 out-of-bounds boxes, and summarizes pcb_0001.jpg component areas.
+
+================================================================================
+DEMO QUERY 2: Scenario 2 (Class Imbalance Audit)...
+RETRIEVED CHUNKS: [{'chunk_id': 'coco_category_1', 'score': 0.6926}, {'chunk_id': 'coco_category_5', 'score': 0.5914}, {'chunk_id': 'coco_category_4', 'score': 0.5594}, {'chunk_id': 'coco_images_61_65', 'score': 0.5305}, {'chunk_id': 'coco_images_21_25', 'score': 0.5037}]
+TOOL CALLS EXECUTED (1):
+  1. analyze_class_imbalance()
+     -> total_images=155, total_annotations=428, imbalance_ratio_max_over_min=10.05 (HIGH), normalized_shannon_entropy=0.7941
+     -> circuit board: 201 (46.96%), microchip: 131 (30.61%), capacitor: 52 (12.15%), connector: 24 (5.61%), resistor: 20 (4.67%)
+
+================================================================================
+DEMO QUERY 3: Scenario 3 (Dataset Health vs Training Convergence)...
+RETRIEVED CHUNKS: [{'chunk_id': 'train_end_summary', 'score': 0.8964}, {'chunk_id': 'train_config', 'score': 0.5003}, {'chunk_id': 'train_epochs_5_8', 'score': 0.1877}, {'chunk_id': 'coco_global_summary', 'score': 0.1703}, {'chunk_id': 'train_epochs_1_4', 'score': 0.166}]
+TOOL CALLS EXECUTED (1):
+  1. analyze_training_metrics()
+     -> epochs_completed=10, best_epoch=10, val_total_loss=5.2496, val_mean_iou=0.4067, val_cls_acc=0.411, val_precision_50=0.5385, val_recall_50=0.1628, stopped_early=False, generalization_gap=0.7275
+```
