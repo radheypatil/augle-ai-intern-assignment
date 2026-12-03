@@ -1,0 +1,7435 @@
+{
+  "info": {
+    "description": "Circuit Board (PCB) Auto-Labeled Dataset (Grounding DINO + Optional SAM)",
+    "url": "https://commons.wikimedia.org",
+    "version": "1.0",
+    "year": 2026,
+    "contributor": "Augle AI Intern Pipeline",
+    "date_created": "2026/12/03"
+  },
+  "licenses": [
+    {
+      "id": 1,
+      "name": "Wikimedia Commons Open Licenses (CC-BY / CC-BY-SA / Public Domain)",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Licensing"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "width": 1156,
+      "height": 916,
+      "file_name": "pcb_0001.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/%22LES_ROUTES_DE_L%27INFO...%22_-_%22THE_ROADS_OF_THE_INFORMATION...%22_%283909736372%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:01.841973+00:00"
+    },
+    {
+      "id": 2,
+      "width": 1065,
+      "height": 833,
+      "file_name": "pcb_0002.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/%28r%29eliures.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:03.632781+00:00"
+    },
+    {
+      "id": 3,
+      "width": 2576,
+      "height": 1934,
+      "file_name": "pcb_0003.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/03_phasma-umbilical-board-built-in-hackerspace.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:04.967713+00:00"
+    },
+    {
+      "id": 4,
+      "width": 4000,
+      "height": 2660,
+      "file_name": "pcb_0004.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Arduino_Mega_2560.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:17.138653+00:00"
+    },
+    {
+      "id": 5,
+      "width": 2304,
+      "height": 1728,
+      "file_name": "pcb_0005.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Arduinome_-_Assembling_%282009-06-10_14.53.20_by_c-g.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:20.431123+00:00"
+    },
+    {
+      "id": 6,
+      "width": 2304,
+      "height": 1728,
+      "file_name": "pcb_0006.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Arduinome_-_Assembling_%282009-06-10_14.58.05_by_c-g.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:22.574778+00:00"
+    },
+    {
+      "id": 7,
+      "width": 2304,
+      "height": 1728,
+      "file_name": "pcb_0007.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Arduinome_-_Assembling_%282009-06-10_15.32.54_by_c-g.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:27.511716+00:00"
+    },
+    {
+      "id": 8,
+      "width": 2304,
+      "height": 1728,
+      "file_name": "pcb_0008.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Arduinome_-_Assembling_%282009-06-10_18.20.33_by_c-g.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:30.517092+00:00"
+    },
+    {
+      "id": 9,
+      "width": 2304,
+      "height": 1728,
+      "file_name": "pcb_0009.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Arduinome_buttonpad_PCBs_arrived_%282009-06-09_18.18.55_by_c-g.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:32.935304+00:00"
+    },
+    {
+      "id": 10,
+      "width": 2304,
+      "height": 1728,
+      "file_name": "pcb_0010.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Arduinome_buttonpad_PCBs_arrived_%282009-06-09_18.19.08_by_c-g.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:36.756047+00:00"
+    },
+    {
+      "id": 11,
+      "width": 1800,
+      "height": 1600,
+      "file_name": "pcb_0011.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Arvin_Eight_Transistor_64R38_Radio_circuit_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:42.176133+00:00"
+    },
+    {
+      "id": 12,
+      "width": 1800,
+      "height": 1600,
+      "file_name": "pcb_0012.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Arvin_Eight_Transistor_64R38_Radio_printed_circuit_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:45.515249+00:00"
+    },
+    {
+      "id": 13,
+      "width": 2304,
+      "height": 1728,
+      "file_name": "pcb_0013.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Assembling_the_Arduinome_%282009-06-10_16.19.47_by_c-g.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:49.724097+00:00"
+    },
+    {
+      "id": 14,
+      "width": 1440,
+      "height": 1080,
+      "file_name": "pcb_0014.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Assortment_solid-state_computer-storage_mediums.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:51.430694+00:00"
+    },
+    {
+      "id": 15,
+      "width": 1793,
+      "height": 1469,
+      "file_name": "pcb_0015.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/AT%26T_Picturephone_Mod_II_-_right_side_view_with_its_cover_removed.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:36:53.917719+00:00"
+    },
+    {
+      "id": 16,
+      "width": 4803,
+      "height": 2911,
+      "file_name": "pcb_0016.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/ATI%40500nm%40Fixed-pipeline%40Mach64_GT-B%403D_RAGE_II%40215GT2CB12_CTTEBRIL-00_J651DNM_A22Pj9648_MALTA_DSC04655_%2830402366555%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:07.702923+00:00"
+    },
+    {
+      "id": 17,
+      "width": 3596,
+      "height": 2270,
+      "file_name": "pcb_0017.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Audigy-2-ZS.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:13.686393+00:00"
+    },
+    {
+      "id": 18,
+      "width": 3174,
+      "height": 4761,
+      "file_name": "pcb_0018.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Aufzugsteuerung_Treppe_Freudenstadt23022020.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:26.802059+00:00"
+    },
+    {
+      "id": 19,
+      "width": 2304,
+      "height": 1728,
+      "file_name": "pcb_0019.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Aurora_2ch_mixer_board_arrived_%282009-07-28_11.20.55_by_c-g.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:30.314692+00:00"
+    },
+    {
+      "id": 20,
+      "width": 2304,
+      "height": 1728,
+      "file_name": "pcb_0020.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Aurora_2ch_mixer_board_arrived_%282009-07-28_11.21.30_by_c-g.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:31.914683+00:00"
+    },
+    {
+      "id": 21,
+      "width": 3264,
+      "height": 2448,
+      "file_name": "pcb_0021.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Auto_EV_Bharat_4.0%2C_KTPO_Exhibition_and_Convention_Centre%2C_Bangalore_%282025%29_90.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:35.010473+00:00"
+    },
+    {
+      "id": 22,
+      "width": 2830,
+      "height": 1900,
+      "file_name": "pcb_0022.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Aviation_Electronics_Technician_3rd_Class_W._Chislett_uses_a_magnifier_as_he_does_detail_work_on_a_printed_circuit_board_in_an_Aircraft_Intermediate_Maintenance_Department_%28AIMD%29_sh_-_DPLA_-_4d65ac64ff5afc03a8057c148ecc6284.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:37.917959+00:00"
+    },
+    {
+      "id": 23,
+      "width": 2376,
+      "height": 1020,
+      "file_name": "pcb_0023.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Back_of_a_Hanshow_Nebular_Pro_437Q-N_electronic_shelf_label.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:39.902300+00:00"
+    },
+    {
+      "id": 24,
+      "width": 1680,
+      "height": 888,
+      "file_name": "pcb_0024.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Back_of_a_troniTAG_2.13_ESL_BWR_C21ZB_electronic_shelf_label.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:41.795501+00:00"
+    },
+    {
+      "id": 25,
+      "width": 3162,
+      "height": 1257,
+      "file_name": "pcb_0025.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Back_of_the_electronic_paper_display_in_a_Hanshow_Nebular_Pro_437Q-N.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:42.985444+00:00"
+    },
+    {
+      "id": 26,
+      "width": 2772,
+      "height": 1260,
+      "file_name": "pcb_0026.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Back_of_the_electronic_paper_display_in_a_troniTAG_2.13_ESL_BWR_C21ZB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:45.041486+00:00"
+    },
+    {
+      "id": 27,
+      "width": 2622,
+      "height": 1272,
+      "file_name": "pcb_0027.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Back_of_the_main_printed_circuit_board_of_a_Hanshow_Nebular_Pro_437Q-N.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:46.847026+00:00"
+    },
+    {
+      "id": 28,
+      "width": 2652,
+      "height": 1248,
+      "file_name": "pcb_0028.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Back_of_the_main_printed_circuit_board_of_a_troniTAG_2.13_ESL_BWR_C21ZB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:48.908657+00:00"
+    },
+    {
+      "id": 29,
+      "width": 3397,
+      "height": 2547,
+      "file_name": "pcb_0029.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Back_side_of_Glass_Circuit_Board_in_Sharp_EL-805_Calculator_Made_in_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:37:52.636733+00:00"
+    },
+    {
+      "id": 30,
+      "width": 5088,
+      "height": 4831,
+      "file_name": "pcb_0030.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Backplane_iei_spxe-11s-r10_IMGP2866_smial_wp.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:04.850216+00:00"
+    },
+    {
+      "id": 31,
+      "width": 5122,
+      "height": 4848,
+      "file_name": "pcb_0031.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Backplane_iei_spxe-11s-r10_mit_millimetermass_IMGP2863_smial_wp.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:12.049056+00:00"
+    },
+    {
+      "id": 32,
+      "width": 3648,
+      "height": 2056,
+      "file_name": "pcb_0032.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Backview_of_old_Soviet_PCB.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:15.274035+00:00"
+    },
+    {
+      "id": 33,
+      "width": 1635,
+      "height": 1632,
+      "file_name": "pcb_0033.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Barrett_BORS_disassembled_main_circuit_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:17.835188+00:00"
+    },
+    {
+      "id": 34,
+      "width": 1392,
+      "height": 852,
+      "file_name": "pcb_0034.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Battery_and_printed_circuit_board_of_a_Hanshow_Nebular_Pro_154Q-N.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:19.737058+00:00"
+    },
+    {
+      "id": 35,
+      "width": 3528,
+      "height": 1470,
+      "file_name": "pcb_0035.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Battery_and_printed_circuit_board_of_a_Hanshow_Nebular_Pro_437Q-N.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:21.533589+00:00"
+    },
+    {
+      "id": 36,
+      "width": 2172,
+      "height": 1353,
+      "file_name": "pcb_0036.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Bead_probes_on_PCIe_lanes.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:26.359229+00:00"
+    },
+    {
+      "id": 37,
+      "width": 4272,
+      "height": 2848,
+      "file_name": "pcb_0037.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Beatricemaking01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:29.304384+00:00"
+    },
+    {
+      "id": 38,
+      "width": 1446,
+      "height": 924,
+      "file_name": "pcb_0038.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bell_666_2-transistor_radio_circuit_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:31.015049+00:00"
+    },
+    {
+      "id": 39,
+      "width": 1577,
+      "height": 1648,
+      "file_name": "pcb_0039.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Biodegradable_RF_PCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:34.184894+00:00"
+    },
+    {
+      "id": 40,
+      "width": 1080,
+      "height": 602,
+      "file_name": "pcb_0040.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/BITalino_Board.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:38.097147+00:00"
+    },
+    {
+      "id": 41,
+      "width": 5184,
+      "height": 3456,
+      "file_name": "pcb_0041.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Blue_PCB_Decoration_in_Zhichunli_Station_%28close-up%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:42.087850+00:00"
+    },
+    {
+      "id": 42,
+      "width": 1536,
+      "height": 2048,
+      "file_name": "pcb_0042.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Board_1_which_should_be_converted_to_a_LAB_power_supply.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:44.485498+00:00"
+    },
+    {
+      "id": 43,
+      "width": 1034,
+      "height": 768,
+      "file_name": "pcb_0043.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Boost_and_Drive_relays_mounted_on_PC_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:48.844460+00:00"
+    },
+    {
+      "id": 44,
+      "width": 2592,
+      "height": 1936,
+      "file_name": "pcb_0044.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bottom_of_board.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:51.266432+00:00"
+    },
+    {
+      "id": 45,
+      "width": 3888,
+      "height": 2592,
+      "file_name": "pcb_0045.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/BPMA_collection_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:54.157188+00:00"
+    },
+    {
+      "id": 46,
+      "width": 6028,
+      "height": 4012,
+      "file_name": "pcb_0046.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Brian_Kostiuk_2017_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:38:59.691543+00:00"
+    },
+    {
+      "id": 47,
+      "width": 4005,
+      "height": 5340,
+      "file_name": "pcb_0047.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Brita_Memo_-_case_removed-1405.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:05.515824+00:00"
+    },
+    {
+      "id": 48,
+      "width": 5315,
+      "height": 3986,
+      "file_name": "pcb_0048.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Brita_Memo-1218.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:09.837124+00:00"
+    },
+    {
+      "id": 49,
+      "width": 1061,
+      "height": 796,
+      "file_name": "pcb_0049.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Brocken_Soldering_joint-Closer_Look_Up.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:11.089245+00:00"
+    },
+    {
+      "id": 50,
+      "width": 3000,
+      "height": 4000,
+      "file_name": "pcb_0050.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Broken_Sata_Adaptor.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:13.114803+00:00"
+    },
+    {
+      "id": 51,
+      "width": 2592,
+      "height": 1944,
+      "file_name": "pcb_0051.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/BT_Hume_Hub_3.0_Type_A_circuit_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:16.400273+00:00"
+    },
+    {
+      "id": 52,
+      "width": 1000,
+      "height": 667,
+      "file_name": "pcb_0052.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Building_Tour_2021-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:18.695151+00:00"
+    },
+    {
+      "id": 53,
+      "width": 1407,
+      "height": 723,
+      "file_name": "pcb_0053.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Buried_via_process.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:20.392166+00:00"
+    },
+    {
+      "id": 54,
+      "width": 5202,
+      "height": 3465,
+      "file_name": "pcb_0054.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Caleidoscopic_eyes_%2815236238748%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:25.977588+00:00"
+    },
+    {
+      "id": 55,
+      "width": 1800,
+      "height": 1700,
+      "file_name": "pcb_0055.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Canon_LD_8M2_Keyboard_PCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:29.314633+00:00"
+    },
+    {
+      "id": 56,
+      "width": 2000,
+      "height": 1800,
+      "file_name": "pcb_0056.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Canon_LE-10_ICs_PCB_solder_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:31.465021+00:00"
+    },
+    {
+      "id": 57,
+      "width": 1260,
+      "height": 1500,
+      "file_name": "pcb_0057.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Canon_Palmtronic_LD_8M2_Main_PCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:33.530267+00:00"
+    },
+    {
+      "id": 58,
+      "width": 1660,
+      "height": 960,
+      "file_name": "pcb_0058.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Canon_Pocketronic_Close_up_View_of_the_Thermal_Printer_PCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:35.300355+00:00"
+    },
+    {
+      "id": 59,
+      "width": 1775,
+      "height": 1545,
+      "file_name": "pcb_0059.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Canon_Pocketronic_Master_Clock_and_Timing_Circuitry_PCB_version_1970_Solder_Side.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:37.575553+00:00"
+    },
+    {
+      "id": 60,
+      "width": 1380,
+      "height": 1200,
+      "file_name": "pcb_0060.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Canon_Pocketronic_Master_Clock_and_Timing_Circuitry_PCB_version_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:39.093353+00:00"
+    },
+    {
+      "id": 61,
+      "width": 2904,
+      "height": 3184,
+      "file_name": "pcb_0061.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Carte_%C3%A9lectronique_du_visualisateur_KVB%2C_vue_de_dessus..jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:41.390135+00:00"
+    },
+    {
+      "id": 62,
+      "width": 2976,
+      "height": 3176,
+      "file_name": "pcb_0062.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Carte_%C3%A9lectronique_KVB_dessous.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:43.712342+00:00"
+    },
+    {
+      "id": 63,
+      "width": 1715,
+      "height": 1700,
+      "file_name": "pcb_0063.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Casio_J1_Keyboard_PCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:46.476080+00:00"
+    },
+    {
+      "id": 64,
+      "width": 1375,
+      "height": 1798,
+      "file_name": "pcb_0064.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Casio_J1_Main_PCB_solder_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:48.289704+00:00"
+    },
+    {
+      "id": 65,
+      "width": 3000,
+      "height": 4000,
+      "file_name": "pcb_0065.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Cc2530_for_zigbee.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:50.692046+00:00"
+    },
+    {
+      "id": 66,
+      "width": 5628,
+      "height": 1762,
+      "file_name": "pcb_0066.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/CeramicThickFilmHybridPCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:52.593642+00:00"
+    },
+    {
+      "id": 67,
+      "width": 2816,
+      "height": 2112,
+      "file_name": "pcb_0067.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Cher_Wang_in_WEF.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:54.530127+00:00"
+    },
+    {
+      "id": 68,
+      "width": 2240,
+      "height": 1368,
+      "file_name": "pcb_0068.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Chip_computer_part.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:56.540359+00:00"
+    },
+    {
+      "id": 69,
+      "width": 2048,
+      "height": 1536,
+      "file_name": "pcb_0069.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Chips_computer_mainboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:58.033853+00:00"
+    },
+    {
+      "id": 70,
+      "width": 2048,
+      "height": 1536,
+      "file_name": "pcb_0070.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chips_part_electronics.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:39:59.335432+00:00"
+    },
+    {
+      "id": 71,
+      "width": 2048,
+      "height": 1365,
+      "file_name": "pcb_0071.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Circuit_Board_%28260854457%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:01.146171+00:00"
+    },
+    {
+      "id": 72,
+      "width": 3264,
+      "height": 2448,
+      "file_name": "pcb_0072.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Circuit_board_%289354056039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:04.041138+00:00"
+    },
+    {
+      "id": 73,
+      "width": 2690,
+      "height": 1985,
+      "file_name": "pcb_0073.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Circuit_board_1_%284521836541%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:06.162662+00:00"
+    },
+    {
+      "id": 74,
+      "width": 968,
+      "height": 1296,
+      "file_name": "pcb_0074.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Circuit_board_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:07.662264+00:00"
+    },
+    {
+      "id": 75,
+      "width": 3264,
+      "height": 2448,
+      "file_name": "pcb_0075.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Circuit_board_after_manual_etching.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:09.275362+00:00"
+    },
+    {
+      "id": 76,
+      "width": 3465,
+      "height": 5202,
+      "file_name": "pcb_0076.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Circuit_Board_closeup_%286901691863%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:27.811360+00:00"
+    },
+    {
+      "id": 77,
+      "width": 3465,
+      "height": 5202,
+      "file_name": "pcb_0077.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Circuit_Board_closeup_%286901695633%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:35.496043+00:00"
+    },
+    {
+      "id": 78,
+      "width": 3465,
+      "height": 5202,
+      "file_name": "pcb_0078.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Circuit_Board_closeup_%286901771187%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:42.399439+00:00"
+    },
+    {
+      "id": 79,
+      "width": 2821,
+      "height": 1518,
+      "file_name": "pcb_0079.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Circuit_board_with_protective_layer_ready_for_etching.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:45.958217+00:00"
+    },
+    {
+      "id": 80,
+      "width": 4000,
+      "height": 3000,
+      "file_name": "pcb_0080.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Circuit_board%2C_1%2C_Esbjerg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:48.629836+00:00"
+    },
+    {
+      "id": 81,
+      "width": 4000,
+      "height": 3000,
+      "file_name": "pcb_0081.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Circuit_board%2C_2%2C_Esbjerg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:55.123699+00:00"
+    },
+    {
+      "id": 82,
+      "width": 1440,
+      "height": 900,
+      "file_name": "pcb_0082.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Circuit_boards_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:40:57.938509+00:00"
+    },
+    {
+      "id": 83,
+      "width": 2576,
+      "height": 2155,
+      "file_name": "pcb_0083.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Circuit_Design.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:41:27.435761+00:00"
+    },
+    {
+      "id": 84,
+      "width": 4912,
+      "height": 3264,
+      "file_name": "pcb_0084.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Circuit_imprim%C3%A9_%2851256651177%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:41:45.323262+00:00"
+    },
+    {
+      "id": 85,
+      "width": 3264,
+      "height": 2448,
+      "file_name": "pcb_0085.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Circuit_imprim%C3%A9_autour_d%27un_STM32.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:41:53.441436+00:00"
+    },
+    {
+      "id": 86,
+      "width": 1760,
+      "height": 931,
+      "file_name": "pcb_0086.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Circuit_info.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:41:55.554867+00:00"
+    },
+    {
+      "id": 87,
+      "width": 2747,
+      "height": 2105,
+      "file_name": "pcb_0087.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Circuit-boards-01_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:41:59.654947+00:00"
+    },
+    {
+      "id": 88,
+      "width": 1604,
+      "height": 1013,
+      "file_name": "pcb_0088.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Circuit-boards-02_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:42:01.999381+00:00"
+    },
+    {
+      "id": 89,
+      "width": 4234,
+      "height": 3091,
+      "file_name": "pcb_0089.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Circuit-boards-03_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:42:05.087335+00:00"
+    },
+    {
+      "id": 90,
+      "width": 3965,
+      "height": 3069,
+      "file_name": "pcb_0090.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Circuit-boards-04_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:42:09.074584+00:00"
+    },
+    {
+      "id": 91,
+      "width": 4131,
+      "height": 2826,
+      "file_name": "pcb_0091.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Circuit-boards-05_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:42:14.528209+00:00"
+    },
+    {
+      "id": 92,
+      "width": 2282,
+      "height": 1959,
+      "file_name": "pcb_0092.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Circuit-boards-06_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:42:17.395292+00:00"
+    },
+    {
+      "id": 93,
+      "width": 4382,
+      "height": 3023,
+      "file_name": "pcb_0093.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Circuit-boards-07_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:42:22.040921+00:00"
+    },
+    {
+      "id": 94,
+      "width": 3233,
+      "height": 2961,
+      "file_name": "pcb_0094.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Circuit-boards-08_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:42:27.613430+00:00"
+    },
+    {
+      "id": 95,
+      "width": 3932,
+      "height": 2872,
+      "file_name": "pcb_0095.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Circuit-boards-09_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:42:34.475321+00:00"
+    },
+    {
+      "id": 96,
+      "width": 5404,
+      "height": 3716,
+      "file_name": "pcb_0096.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Circuit-boards-10_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:42:41.264229+00:00"
+    },
+    {
+      "id": 97,
+      "width": 5665,
+      "height": 3484,
+      "file_name": "pcb_0097.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Circuit-boards-11_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:42:53.774606+00:00"
+    },
+    {
+      "id": 98,
+      "width": 3225,
+      "height": 3457,
+      "file_name": "pcb_0098.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Circuit-boards-12_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:42:57.271231+00:00"
+    },
+    {
+      "id": 99,
+      "width": 4253,
+      "height": 2498,
+      "file_name": "pcb_0099.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Circuit-boards-13_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:03.033135+00:00"
+    },
+    {
+      "id": 100,
+      "width": 2212,
+      "height": 1100,
+      "file_name": "pcb_0100.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Circuit-boards-15_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:04.923619+00:00"
+    },
+    {
+      "id": 101,
+      "width": 2448,
+      "height": 1923,
+      "file_name": "pcb_0101.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Circuit-playground-sideview.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:07.333517+00:00"
+    },
+    {
+      "id": 102,
+      "width": 1024,
+      "height": 768,
+      "file_name": "pcb_0102.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Circuitboard.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:09.558036+00:00"
+    },
+    {
+      "id": 103,
+      "width": 1235,
+      "height": 926,
+      "file_name": "pcb_0103.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/CircuitBoardByDesignermadsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:10.944428+00:00"
+    },
+    {
+      "id": 104,
+      "width": 1536,
+      "height": 2048,
+      "file_name": "pcb_0104.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Circuito_impreso.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:13.970411+00:00"
+    },
+    {
+      "id": 105,
+      "width": 4128,
+      "height": 3096,
+      "file_name": "pcb_0105.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Circuito_Impresso_IFSC_1_%2851121417154%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:18.869424+00:00"
+    },
+    {
+      "id": 106,
+      "width": 2491,
+      "height": 2315,
+      "file_name": "pcb_0106.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Circuito_integrado_A..JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:25.340040+00:00"
+    },
+    {
+      "id": 107,
+      "width": 2495,
+      "height": 2475,
+      "file_name": "pcb_0107.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Circuito_integrado_R.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:32.598558+00:00"
+    },
+    {
+      "id": 108,
+      "width": 4000,
+      "height": 3000,
+      "file_name": "pcb_0108.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Circuitry_inside_a_VHS_Player.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:39.847647+00:00"
+    },
+    {
+      "id": 109,
+      "width": 2048,
+      "height": 1367,
+      "file_name": "pcb_0109.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Circuits_%28127112821%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:41.824969+00:00"
+    },
+    {
+      "id": 110,
+      "width": 4000,
+      "height": 3000,
+      "file_name": "pcb_0110.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Circuits_%285581371680%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:50.062182+00:00"
+    },
+    {
+      "id": 111,
+      "width": 3264,
+      "height": 2448,
+      "file_name": "pcb_0111.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Close-up_of_a_VHS_Player_Circuit_Board_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:52.235625+00:00"
+    },
+    {
+      "id": 112,
+      "width": 3264,
+      "height": 2448,
+      "file_name": "pcb_0112.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Close-up_of_a_VHS_Player_Circuit_Board.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:43:57.529411+00:00"
+    },
+    {
+      "id": 113,
+      "width": 6016,
+      "height": 4016,
+      "file_name": "pcb_0113.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Close-up_view_of_a_circuit_board_being_held_near_an_air_conditioning_unit_in_a_contemporary_indoor_environment.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:44:20.390594+00:00"
+    },
+    {
+      "id": 114,
+      "width": 1511,
+      "height": 1080,
+      "file_name": "pcb_0114.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/CM153_LMSI_3D_Render.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:44:24.681382+00:00"
+    },
+    {
+      "id": 115,
+      "width": 1500,
+      "height": 1500,
+      "file_name": "pcb_0115.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Commander-X16-Develper-Edition.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:44:29.094594+00:00"
+    },
+    {
+      "id": 116,
+      "width": 1280,
+      "height": 960,
+      "file_name": "pcb_0116.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Computer_chips_circuits_boards.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:44:30.996403+00:00"
+    },
+    {
+      "id": 117,
+      "width": 2400,
+      "height": 3600,
+      "file_name": "pcb_0117.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Computer_Circuit_Board_MOD_45153618.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:44:35.714918+00:00"
+    },
+    {
+      "id": 118,
+      "width": 3600,
+      "height": 2400,
+      "file_name": "pcb_0118.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Computer_Circuit_Board_MOD_45153619.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:44:40.159613+00:00"
+    },
+    {
+      "id": 119,
+      "width": 3600,
+      "height": 2400,
+      "file_name": "pcb_0119.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Computer_Circuit_Board_MOD_45153620.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:44:47.091256+00:00"
+    },
+    {
+      "id": 120,
+      "width": 3600,
+      "height": 2318,
+      "file_name": "pcb_0120.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Computer_Circuit_Board_MOD_45153621.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:44:53.855969+00:00"
+    },
+    {
+      "id": 121,
+      "width": 1280,
+      "height": 960,
+      "file_name": "pcb_0121.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Computer_sound_card.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:44:56.486182+00:00"
+    },
+    {
+      "id": 122,
+      "width": 4790,
+      "height": 3193,
+      "file_name": "pcb_0122.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Controller_board_%2814837601847%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:02.849455+00:00"
+    },
+    {
+      "id": 123,
+      "width": 2091,
+      "height": 1482,
+      "file_name": "pcb_0123.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Corroded_contact_pads_on_a_HDD_controller_PCB_IMG_2283.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:04.602797+00:00"
+    },
+    {
+      "id": 124,
+      "width": 933,
+      "height": 1647,
+      "file_name": "pcb_0124.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/CPU87C321_002-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:06.809334+00:00"
+    },
+    {
+      "id": 125,
+      "width": 1556,
+      "height": 1879,
+      "file_name": "pcb_0125.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/CPU87C321_003-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:09.202695+00:00"
+    },
+    {
+      "id": 126,
+      "width": 2178,
+      "height": 1089,
+      "file_name": "pcb_0126.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Cree_woodlands_techno_pixel_art.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:11.527257+00:00"
+    },
+    {
+      "id": 127,
+      "width": 968,
+      "height": 1296,
+      "file_name": "pcb_0127.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Cricuit_board_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:14.612877+00:00"
+    },
+    {
+      "id": 128,
+      "width": 2809,
+      "height": 2105,
+      "file_name": "pcb_0128.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Cross_section_of_printed_circuit_board_%2825140841400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:17.611785+00:00"
+    },
+    {
+      "id": 129,
+      "width": 1600,
+      "height": 1200,
+      "file_name": "pcb_0129.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Cross-section_of_PCB_pins%2C_magnification_x50.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:19.010427+00:00"
+    },
+    {
+      "id": 130,
+      "width": 783,
+      "height": 588,
+      "file_name": "pcb_0130.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/CS_24_percent_HDR_resize.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:20.529188+00:00"
+    },
+    {
+      "id": 131,
+      "width": 1600,
+      "height": 1200,
+      "file_name": "pcb_0131.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/D-link-604-dsl-router-back.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:24.612656+00:00"
+    },
+    {
+      "id": 132,
+      "width": 1600,
+      "height": 1200,
+      "file_name": "pcb_0132.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/D-link-604-dsl-router-cb-downside.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:27.983631+00:00"
+    },
+    {
+      "id": 133,
+      "width": 1600,
+      "height": 1200,
+      "file_name": "pcb_0133.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/D-link-604-dsl-router-front.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:32.639355+00:00"
+    },
+    {
+      "id": 134,
+      "width": 3486,
+      "height": 1906,
+      "file_name": "pcb_0134.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dataindustrier_DataBoard_4006-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:42.885593+00:00"
+    },
+    {
+      "id": 135,
+      "width": 1388,
+      "height": 568,
+      "file_name": "pcb_0135.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/DbandWG.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:48.066484+00:00"
+    },
+    {
+      "id": 136,
+      "width": 3072,
+      "height": 2304,
+      "file_name": "pcb_0136.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/DEC_System_Building_Block_0107942_component_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:45:56.188712+00:00"
+    },
+    {
+      "id": 137,
+      "width": 3072,
+      "height": 2304,
+      "file_name": "pcb_0137.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/DEC_System_Building_Block_0107942_foil_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:46:06.399718+00:00"
+    },
+    {
+      "id": 138,
+      "width": 3072,
+      "height": 2304,
+      "file_name": "pcb_0138.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/DEC_System_Building_Block_0131983_component_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:46:15.567097+00:00"
+    },
+    {
+      "id": 139,
+      "width": 3072,
+      "height": 2304,
+      "file_name": "pcb_0139.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/DEC_System_Building_Block_0131983_foil_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:46:20.472379+00:00"
+    },
+    {
+      "id": 140,
+      "width": 3072,
+      "height": 2304,
+      "file_name": "pcb_0140.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/DEC_System_Building_Block_0131983_package.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:46:30.017601+00:00"
+    },
+    {
+      "id": 141,
+      "width": 3072,
+      "height": 2304,
+      "file_name": "pcb_0141.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/DEC_System_Building_Block_0181782_component_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:46:35.791975+00:00"
+    },
+    {
+      "id": 142,
+      "width": 3072,
+      "height": 2304,
+      "file_name": "pcb_0142.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/DEC_System_Building_Block_0181782_foil_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:46:42.577221+00:00"
+    },
+    {
+      "id": 143,
+      "width": 3072,
+      "height": 2304,
+      "file_name": "pcb_0143.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/DEC_System_Building_Block_0181782_package.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:46:49.004646+00:00"
+    },
+    {
+      "id": 144,
+      "width": 3072,
+      "height": 2304,
+      "file_name": "pcb_0144.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/DEC_System_Module_pouch_bottom.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:46:51.721382+00:00"
+    },
+    {
+      "id": 145,
+      "width": 2857,
+      "height": 2161,
+      "file_name": "pcb_0145.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/DEC_System_Module_pouch_top.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:46:56.999346+00:00"
+    },
+    {
+      "id": 146,
+      "width": 4080,
+      "height": 3072,
+      "file_name": "pcb_0146.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/DEF-TECH_Bharat_2026%2C_KTPO_Exhibition_and_Convention_Centre%2C_Bangalore_164.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:47:07.096934+00:00"
+    },
+    {
+      "id": 147,
+      "width": 4080,
+      "height": 3072,
+      "file_name": "pcb_0147.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/DEF-TECH_Bharat_2026%2C_KTPO_Exhibition_and_Convention_Centre%2C_Bangalore_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:47:24.981021+00:00"
+    },
+    {
+      "id": 148,
+      "width": 4032,
+      "height": 3024,
+      "file_name": "pcb_0148.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Defcon-24-badge-front.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:47:33.690382+00:00"
+    },
+    {
+      "id": 149,
+      "width": 1600,
+      "height": 1200,
+      "file_name": "pcb_0149.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/DELL-Dell_charger_PCB_down.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:47:38.252785+00:00"
+    },
+    {
+      "id": 150,
+      "width": 960,
+      "height": 720,
+      "file_name": "pcb_0150.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/DIY_Printed_Circuit_Board_%287059452663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:47:50.227093+00:00"
+    },
+    {
+      "id": 151,
+      "width": 1320,
+      "height": 1157,
+      "file_name": "pcb_0151.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dldklpcb.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:47:53.543669+00:00"
+    },
+    {
+      "id": 152,
+      "width": 1191,
+      "height": 1575,
+      "file_name": "pcb_0152.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Dragon32_SoundExtensionModule_PCB_Top.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:47:58.050007+00:00"
+    },
+    {
+      "id": 153,
+      "width": 3130,
+      "height": 1408,
+      "file_name": "pcb_0153.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/DragonDataLtd_Iss4_48256_PCB_Top.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:48:00.174722+00:00"
+    },
+    {
+      "id": 154,
+      "width": 2320,
+      "height": 1667,
+      "file_name": "pcb_0154.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/DSAC_-_Flickr_-_psd.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:48:03.426439+00:00"
+    },
+    {
+      "id": 155,
+      "width": 5457,
+      "height": 3638,
+      "file_name": "pcb_0155.jpg",
+      "license": 1,
+      "coco_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/D%C3%BClmen%2C_Kirchspiel%2C_ehem._Sondermunitionslager_Visbeck%2C_Bereich_der_US_Army_--_2020_--_7646.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "date_captured": "2026-12-03T18:48:12.133250+00:00"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 956438.87,
+      "bbox": [
+        30.21,
+        25.78,
+        1103.63,
+        866.63
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 137987.45,
+      "bbox": [
+        504.48,
+        90.76,
+        556.94,
+        247.76
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 1,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 139903.25,
+      "bbox": [
+        502.46,
+        90.09,
+        560.42,
+        249.64
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 1,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 184198.23,
+      "bbox": [
+        51.73,
+        71.59,
+        314.31,
+        586.04
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 2,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 237595.25,
+      "bbox": [
+        30.78,
+        53.36,
+        411.57,
+        577.29
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 2,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 272274.72,
+      "bbox": [
+        485.4,
+        224.57,
+        577.71,
+        471.3
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 2,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 885222.5,
+      "bbox": [
+        0.24,
+        0.0,
+        1064.75,
+        831.39
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 3,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1930526.84,
+      "bbox": [
+        853.01,
+        609.19,
+        1465.34,
+        1317.46
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 3,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 4884685.12,
+      "bbox": [
+        21.04,
+        4.25,
+        2538.91,
+        1923.93
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 3,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2919289.31,
+      "bbox": [
+        820.97,
+        11.51,
+        1525.11,
+        1914.15
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 11,
+      "image_id": 4,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 7025538.37,
+      "bbox": [
+        503.56,
+        619.25,
+        3481.35,
+        2018.05
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 12,
+      "image_id": 4,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 7156695.62,
+      "bbox": [
+        486.85,
+        594.88,
+        3495.18,
+        2047.59
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 13,
+      "image_id": 5,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3574163.13,
+      "bbox": [
+        173.89,
+        45.37,
+        2128.91,
+        1678.87
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 14,
+      "image_id": 5,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 230050.65,
+      "bbox": [
+        1511.18,
+        0.06,
+        791.94,
+        290.49
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 15,
+      "image_id": 5,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 231199.83,
+      "bbox": [
+        1511.61,
+        0.56,
+        791.13,
+        292.24
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 16,
+      "image_id": 6,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2777817.36,
+      "bbox": [
+        20.05,
+        330.35,
+        2002.81,
+        1386.96
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 17,
+      "image_id": 6,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 608499.67,
+      "bbox": [
+        735.57,
+        1021.69,
+        877.61,
+        693.36
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 18,
+      "image_id": 6,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2152915.1,
+      "bbox": [
+        430.06,
+        347.79,
+        1569.02,
+        1372.14
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 19,
+      "image_id": 6,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 811097.41,
+      "bbox": [
+        669.41,
+        369.59,
+        946.88,
+        856.6
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 20,
+      "image_id": 7,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2026336.8,
+      "bbox": [
+        623.78,
+        341.73,
+        1679.28,
+        1206.67
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 21,
+      "image_id": 7,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3898990.93,
+      "bbox": [
+        2.76,
+        13.94,
+        2301.24,
+        1694.3
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 22,
+      "image_id": 8,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 437089.2,
+      "bbox": [
+        669.16,
+        1042.73,
+        651.39,
+        671.01
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 23,
+      "image_id": 8,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 907565.21,
+      "bbox": [
+        278.42,
+        44.15,
+        961.19,
+        944.21
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 24,
+      "image_id": 8,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3861808.9,
+      "bbox": [
+        8.4,
+        23.51,
+        2281.22,
+        1692.87
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 25,
+      "image_id": 8,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1796471.58,
+      "bbox": [
+        273.5,
+        41.17,
+        1905.06,
+        943.0
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 26,
+      "image_id": 8,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 459903.51,
+      "bbox": [
+        661.99,
+        1034.59,
+        673.22,
+        683.14
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 27,
+      "image_id": 8,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 601488.65,
+      "bbox": [
+        1319.16,
+        879.12,
+        948.84,
+        633.92
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 28,
+      "image_id": 9,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 778382.08,
+      "bbox": [
+        1334.54,
+        791.52,
+        896.0,
+        868.73
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 29,
+      "image_id": 9,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 424061.06,
+      "bbox": [
+        1526.04,
+        269.94,
+        776.37,
+        546.21
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 30,
+      "image_id": 9,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3809298.39,
+      "bbox": [
+        12.35,
+        21.37,
+        2280.58,
+        1670.32
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 31,
+      "image_id": 9,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 826942.83,
+      "bbox": [
+        5.15,
+        236.74,
+        832.06,
+        993.85
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 32,
+      "image_id": 10,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2666963.24,
+      "bbox": [
+        281.3,
+        385.69,
+        2011.33,
+        1325.97
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 33,
+      "image_id": 10,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3848655.92,
+      "bbox": [
+        14.49,
+        23.55,
+        2274.7,
+        1691.94
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 34,
+      "image_id": 11,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2723147.14,
+      "bbox": [
+        7.41,
+        29.72,
+        1769.07,
+        1539.31
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 35,
+      "image_id": 11,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2726887.88,
+      "bbox": [
+        6.46,
+        28.6,
+        1771.27,
+        1539.51
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 36,
+      "image_id": 11,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 129761.36,
+      "bbox": [
+        442.8,
+        635.98,
+        352.44,
+        368.18
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 37,
+      "image_id": 12,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2748544.33,
+      "bbox": [
+        23.75,
+        16.3,
+        1745.95,
+        1574.24
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 38,
+      "image_id": 12,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2763666.22,
+      "bbox": [
+        19.93,
+        13.32,
+        1752.45,
+        1577.03
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 39,
+      "image_id": 12,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 283030.18,
+      "bbox": [
+        252.72,
+        289.93,
+        548.2,
+        516.29
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 40,
+      "image_id": 12,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 137322.83,
+      "bbox": [
+        927.44,
+        604.35,
+        373.17,
+        367.99
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 41,
+      "image_id": 13,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1847732.36,
+      "bbox": [
+        161.38,
+        132.08,
+        1353.66,
+        1364.99
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 42,
+      "image_id": 13,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3800826.86,
+      "bbox": [
+        13.2,
+        35.3,
+        2270.94,
+        1673.68
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 43,
+      "image_id": 14,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 498746.64,
+      "bbox": [
+        76.04,
+        497.85,
+        983.76,
+        506.98
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 44,
+      "image_id": 14,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1342300.92,
+      "bbox": [
+        6.09,
+        135.61,
+        1429.47,
+        939.02
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 45,
+      "image_id": 14,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1349213.41,
+      "bbox": [
+        6.24,
+        130.68,
+        1428.51,
+        944.49
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 46,
+      "image_id": 14,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 495114.05,
+      "bbox": [
+        76.92,
+        498.19,
+        981.96,
+        504.21
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 47,
+      "image_id": 14,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 497066.93,
+      "bbox": [
+        76.65,
+        497.38,
+        981.88,
+        506.24
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 48,
+      "image_id": 15,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1267093.33,
+      "bbox": [
+        569.83,
+        153.13,
+        1043.76,
+        1213.97
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 49,
+      "image_id": 15,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2460712.11,
+      "bbox": [
+        26.3,
+        2.49,
+        1700.62,
+        1446.95
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 50,
+      "image_id": 15,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 838365.47,
+      "bbox": [
+        19.59,
+        0.0,
+        574.16,
+        1460.16
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 51,
+      "image_id": 15,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2538887.28,
+      "bbox": [
+        12.81,
+        1.05,
+        1740.12,
+        1459.03
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 52,
+      "image_id": 16,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 10799924.39,
+      "bbox": [
+        180.13,
+        382.14,
+        4508.61,
+        2395.4
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 53,
+      "image_id": 16,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 10936085.94,
+      "bbox": [
+        174.02,
+        360.77,
+        4520.37,
+        2419.29
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 54,
+      "image_id": 16,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 482280.47,
+      "bbox": [
+        1954.31,
+        1064.16,
+        825.54,
+        584.2
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 55,
+      "image_id": 16,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 594280.5,
+      "bbox": [
+        2606.0,
+        360.12,
+        1324.42,
+        448.71
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 56,
+      "image_id": 16,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 482261.36,
+      "bbox": [
+        1954.63,
+        1063.78,
+        825.79,
+        584.0
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 57,
+      "image_id": 17,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 7766881.02,
+      "bbox": [
+        27.26,
+        13.11,
+        3520.16,
+        2206.4
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 58,
+      "image_id": 17,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 7817992.32,
+      "bbox": [
+        23.13,
+        12.47,
+        3527.37,
+        2216.38
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 59,
+      "image_id": 18,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5222065.37,
+      "bbox": [
+        445.86,
+        1034.86,
+        1702.84,
+        3066.68
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 60,
+      "image_id": 18,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 11918466.46,
+      "bbox": [
+        185.43,
+        0.0,
+        2505.88,
+        4756.2
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 61,
+      "image_id": 19,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3673397.64,
+      "bbox": [
+        47.97,
+        7.96,
+        2166.11,
+        1695.85
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 62,
+      "image_id": 20,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2830837.45,
+      "bbox": [
+        115.33,
+        126.32,
+        1995.74,
+        1418.44
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 63,
+      "image_id": 20,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2872924.4,
+      "bbox": [
+        113.66,
+        121.44,
+        2005.0,
+        1432.88
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 64,
+      "image_id": 21,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3641789.31,
+      "bbox": [
+        9.56,
+        575.47,
+        3250.93,
+        1120.23
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 65,
+      "image_id": 21,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 464636.27,
+      "bbox": [
+        1045.51,
+        952.56,
+        879.41,
+        528.35
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 66,
+      "image_id": 22,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 202068.22,
+      "bbox": [
+        423.0,
+        1356.53,
+        719.36,
+        280.9
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 67,
+      "image_id": 23,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2108312.37,
+      "bbox": [
+        41.27,
+        30.08,
+        2303.21,
+        915.38
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 68,
+      "image_id": 23,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2151240.8,
+      "bbox": [
+        37.33,
+        21.49,
+        2309.71,
+        931.39
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 69,
+      "image_id": 23,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1294659.22,
+      "bbox": [
+        43.45,
+        36.38,
+        2295.78,
+        563.93
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 70,
+      "image_id": 23,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 1287818.88,
+      "bbox": [
+        44.5,
+        37.41,
+        2293.86,
+        561.42
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 71,
+      "image_id": 23,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 1287925.0,
+      "bbox": [
+        40.33,
+        35.76,
+        2301.51,
+        559.6
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 72,
+      "image_id": 23,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 2144602.29,
+      "bbox": [
+        38.56,
+        26.72,
+        2307.91,
+        929.24
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 73,
+      "image_id": 24,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1320797.54,
+      "bbox": [
+        33.5,
+        32.14,
+        1623.06,
+        813.77
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 74,
+      "image_id": 24,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1348941.93,
+      "bbox": [
+        32.01,
+        25.59,
+        1626.76,
+        829.22
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 75,
+      "image_id": 25,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2462247.9,
+      "bbox": [
+        67.14,
+        244.96,
+        3045.0,
+        808.62
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 76,
+      "image_id": 25,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3544779.57,
+      "bbox": [
+        20.04,
+        40.3,
+        3129.91,
+        1132.55
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 77,
+      "image_id": 25,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2361279.44,
+      "bbox": [
+        81.31,
+        262.21,
+        3001.69,
+        786.65
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 78,
+      "image_id": 25,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3577317.39,
+      "bbox": [
+        29.19,
+        37.28,
+        3112.47,
+        1149.35
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 79,
+      "image_id": 26,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3148188.35,
+      "bbox": [
+        114.07,
+        26.21,
+        2646.96,
+        1189.36
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 80,
+      "image_id": 26,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2276417.75,
+      "bbox": [
+        377.28,
+        129.74,
+        2310.31,
+        985.33
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 81,
+      "image_id": 26,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3268366.88,
+      "bbox": [
+        82.55,
+        10.33,
+        2679.78,
+        1219.64
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 82,
+      "image_id": 27,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2777314.11,
+      "bbox": [
+        143.22,
+        54.93,
+        2411.47,
+        1151.71
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 83,
+      "image_id": 27,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2837842.51,
+      "bbox": [
+        123.18,
+        46.59,
+        2431.2,
+        1167.26
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 84,
+      "image_id": 28,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2937903.82,
+      "bbox": [
+        34.48,
+        42.33,
+        2569.76,
+        1143.26
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 85,
+      "image_id": 29,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3540814.76,
+      "bbox": [
+        988.46,
+        144.87,
+        1563.75,
+        2264.31
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 86,
+      "image_id": 29,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3572230.39,
+      "bbox": [
+        984.65,
+        145.03,
+        1577.68,
+        2264.23
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 87,
+      "image_id": 29,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 273885.25,
+      "bbox": [
+        1482.45,
+        1000.35,
+        495.03,
+        553.27
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 88,
+      "image_id": 30,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 22526662.29,
+      "bbox": [
+        110.54,
+        101.83,
+        4874.35,
+        4621.47
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 89,
+      "image_id": 31,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 22335113.54,
+      "bbox": [
+        136.69,
+        106.37,
+        4846.83,
+        4608.19
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 90,
+      "image_id": 31,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 537248.63,
+      "bbox": [
+        2094.92,
+        1522.15,
+        723.46,
+        742.61
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 91,
+      "image_id": 32,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5439418.94,
+      "bbox": [
+        94.49,
+        171.25,
+        3329.02,
+        1633.94
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 92,
+      "image_id": 32,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 5402579.27,
+      "bbox": [
+        100.91,
+        175.52,
+        3318.13,
+        1628.2
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 93,
+      "image_id": 33,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2341245.33,
+      "bbox": [
+        36.99,
+        55.37,
+        1532.68,
+        1527.55
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 94,
+      "image_id": 33,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2351813.74,
+      "bbox": [
+        35.92,
+        53.56,
+        1536.37,
+        1530.76
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 95,
+      "image_id": 33,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 94474.22,
+      "bbox": [
+        426.03,
+        221.87,
+        445.36,
+        212.13
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 96,
+      "image_id": 34,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 511467.94,
+      "bbox": [
+        683.74,
+        20.76,
+        640.56,
+        798.47
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 97,
+      "image_id": 34,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 474736.79,
+      "bbox": [
+        44.15,
+        26.79,
+        605.03,
+        784.65
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 98,
+      "image_id": 34,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1049249.28,
+      "bbox": [
+        38.14,
+        14.92,
+        1294.81,
+        810.35
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 99,
+      "image_id": 34,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 513166.0,
+      "bbox": [
+        683.27,
+        19.76,
+        641.65,
+        799.76
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 100,
+      "image_id": 34,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 475536.43,
+      "bbox": [
+        43.88,
+        27.09,
+        606.08,
+        784.61
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 101,
+      "image_id": 34,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 510064.4,
+      "bbox": [
+        684.55,
+        20.78,
+        639.86,
+        797.15
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 102,
+      "image_id": 35,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4574366.37,
+      "bbox": [
+        52.93,
+        53.94,
+        3407.73,
+        1342.35
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 103,
+      "image_id": 35,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 683062.99,
+      "bbox": [
+        1311.6,
+        660.3,
+        861.42,
+        792.95
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 104,
+      "image_id": 35,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 4778162.68,
+      "bbox": [
+        30.97,
+        38.11,
+        3463.29,
+        1379.66
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 105,
+      "image_id": 35,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 4544566.53,
+      "bbox": [
+        58.53,
+        56.81,
+        3398.01,
+        1337.42
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 106,
+      "image_id": 36,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2872088.81,
+      "bbox": [
+        12.13,
+        7.08,
+        2147.87,
+        1337.18
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 107,
+      "image_id": 36,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 14063.54,
+      "bbox": [
+        1411.26,
+        395.34,
+        82.79,
+        169.87
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 108,
+      "image_id": 37,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 850754.51,
+      "bbox": [
+        3103.31,
+        1582.25,
+        812.96,
+        1046.49
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 109,
+      "image_id": 37,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 11600355.5,
+      "bbox": [
+        19.1,
+        28.76,
+        4227.92,
+        2743.75
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 110,
+      "image_id": 38,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1254205.58,
+      "bbox": [
+        17.21,
+        17.53,
+        1411.44,
+        888.6
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 111,
+      "image_id": 38,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1255541.16,
+      "bbox": [
+        19.27,
+        16.11,
+        1409.77,
+        890.6
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 112,
+      "image_id": 38,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 686707.89,
+      "bbox": [
+        490.99,
+        82.06,
+        863.99,
+        794.81
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 113,
+      "image_id": 39,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 541789.84,
+      "bbox": [
+        154.19,
+        639.7,
+        1321.89,
+        409.86
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 114,
+      "image_id": 39,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 537155.92,
+      "bbox": [
+        155.33,
+        642.52,
+        1320.28,
+        406.85
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 115,
+      "image_id": 39,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 547497.97,
+      "bbox": [
+        152.46,
+        639.55,
+        1324.09,
+        413.49
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 116,
+      "image_id": 39,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2573351.58,
+      "bbox": [
+        0.0,
+        9.0,
+        1575.65,
+        1633.2
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 117,
+      "image_id": 39,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 684385.74,
+      "bbox": [
+        136.58,
+        594.42,
+        1358.69,
+        503.71
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 118,
+      "image_id": 39,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 543971.33,
+      "bbox": [
+        155.19,
+        639.11,
+        1320.96,
+        411.8
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 119,
+      "image_id": 40,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 551826.39,
+      "bbox": [
+        32.83,
+        29.39,
+        1020.54,
+        540.72
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 120,
+      "image_id": 40,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 10273.24,
+      "bbox": [
+        573.36,
+        65.43,
+        103.54,
+        99.22
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 121,
+      "image_id": 41,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 17295210.08,
+      "bbox": [
+        17.25,
+        8.46,
+        5044.1,
+        3428.8
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 122,
+      "image_id": 41,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 6128759.09,
+      "bbox": [
+        871.65,
+        3.0,
+        2497.06,
+        2454.39
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 123,
+      "image_id": 41,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 17324303.23,
+      "bbox": [
+        18.87,
+        9.04,
+        5051.48,
+        3429.55
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 124,
+      "image_id": 41,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 177463.56,
+      "bbox": [
+        668.3,
+        2873.54,
+        309.24,
+        573.87
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 125,
+      "image_id": 42,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 702113.19,
+      "bbox": [
+        433.53,
+        488.13,
+        595.43,
+        1179.17
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 126,
+      "image_id": 42,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 42990.79,
+      "bbox": [
+        618.06,
+        737.79,
+        183.4,
+        234.41
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 127,
+      "image_id": 43,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 759866.3,
+      "bbox": [
+        6.4,
+        14.9,
+        1019.9,
+        745.04
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 128,
+      "image_id": 44,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3738265.04,
+      "bbox": [
+        449.51,
+        43.44,
+        1979.51,
+        1888.48
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 129,
+      "image_id": 44,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 216390.77,
+      "bbox": [
+        1753.54,
+        0.69,
+        545.01,
+        397.04
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 130,
+      "image_id": 44,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 446632.03,
+      "bbox": [
+        1637.61,
+        0.84,
+        953.12,
+        468.6
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 131,
+      "image_id": 44,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 5016727.45,
+      "bbox": [
+        0.24,
+        0.0,
+        2591.74,
+        1935.66
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 132,
+      "image_id": 44,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 451256.95,
+      "bbox": [
+        1632.1,
+        1.2,
+        957.92,
+        471.08
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 133,
+      "image_id": 45,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 9969577.65,
+      "bbox": [
+        5.14,
+        7.71,
+        3875.85,
+        2572.23
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 134,
+      "image_id": 45,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4765887.74,
+      "bbox": [
+        5.75,
+        2.35,
+        3878.3,
+        1228.86
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 135,
+      "image_id": 46,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3140524.4,
+      "bbox": [
+        2127.44,
+        712.57,
+        1781.11,
+        1763.24
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 136,
+      "image_id": 46,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 6206436.7,
+      "bbox": [
+        2076.61,
+        690.52,
+        1891.18,
+        3281.78
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 137,
+      "image_id": 46,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 459465.68,
+      "bbox": [
+        2718.19,
+        1223.34,
+        658.1,
+        698.17
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 138,
+      "image_id": 47,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 15266751.16,
+      "bbox": [
+        539.79,
+        199.38,
+        3043.55,
+        5016.1
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 139,
+      "image_id": 47,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 1268889.28,
+      "bbox": [
+        1547.84,
+        1375.41,
+        944.81,
+        1343.01
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 140,
+      "image_id": 47,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 15394351.81,
+      "bbox": [
+        526.82,
+        195.28,
+        3068.56,
+        5016.8
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 141,
+      "image_id": 47,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 6755748.39,
+      "bbox": [
+        547.57,
+        2994.37,
+        3030.53,
+        2229.23
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 142,
+      "image_id": 47,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 9578669.83,
+      "bbox": [
+        603.73,
+        326.17,
+        2872.63,
+        3334.46
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 143,
+      "image_id": 47,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 9430639.35,
+      "bbox": [
+        611.53,
+        343.97,
+        2857.25,
+        3300.6
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 144,
+      "image_id": 47,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 9233878.0,
+      "bbox": [
+        607.31,
+        414.05,
+        2856.08,
+        3233.06
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 145,
+      "image_id": 48,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 15350075.03,
+      "bbox": [
+        153.16,
+        500.86,
+        5032.96,
+        3049.91
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 146,
+      "image_id": 48,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 15481885.06,
+      "bbox": [
+        148.37,
+        489.07,
+        5043.37,
+        3069.75
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 147,
+      "image_id": 48,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 5853260.7,
+      "bbox": [
+        1905.36,
+        771.88,
+        2562.23,
+        2284.44
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 148,
+      "image_id": 48,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 5875128.97,
+      "bbox": [
+        1906.84,
+        771.94,
+        2566.13,
+        2289.49
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 149,
+      "image_id": 49,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 844346.45,
+      "bbox": [
+        0.05,
+        0.0,
+        1060.95,
+        795.84
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 150,
+      "image_id": 49,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 38963.77,
+      "bbox": [
+        372.68,
+        153.7,
+        194.12,
+        200.72
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 151,
+      "image_id": 49,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 39209.04,
+      "bbox": [
+        565.51,
+        329.93,
+        188.08,
+        208.47
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 152,
+      "image_id": 50,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 10618119.22,
+      "bbox": [
+        255.58,
+        116.8,
+        2740.57,
+        3874.42
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 153,
+      "image_id": 50,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 1175268.65,
+      "bbox": [
+        370.69,
+        1694.52,
+        981.96,
+        1196.86
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 154,
+      "image_id": 50,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1198125.1,
+      "bbox": [
+        366.79,
+        1688.57,
+        992.08,
+        1207.69
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 155,
+      "image_id": 50,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 1190184.93,
+      "bbox": [
+        368.51,
+        1688.84,
+        986.96,
+        1205.91
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 156,
+      "image_id": 51,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3605335.73,
+      "bbox": [
+        16.84,
+        184.66,
+        2534.97,
+        1422.24
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 157,
+      "image_id": 52,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 650189.53,
+      "bbox": [
+        7.53,
+        3.72,
+        986.99,
+        658.76
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 158,
+      "image_id": 52,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 652007.6,
+      "bbox": [
+        6.4,
+        3.39,
+        988.04,
+        659.9
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 159,
+      "image_id": 53,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 329034.3,
+      "bbox": [
+        838.55,
+        6.85,
+        567.79,
+        579.5
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 160,
+      "image_id": 53,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 211352.93,
+      "bbox": [
+        0.72,
+        116.59,
+        572.09,
+        369.44
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 161,
+      "image_id": 53,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 213232.21,
+      "bbox": [
+        0.37,
+        115.61,
+        573.93,
+        371.53
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 162,
+      "image_id": 53,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 328660.27,
+      "bbox": [
+        838.72,
+        5.81,
+        566.9,
+        579.75
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 163,
+      "image_id": 54,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 17525955.11,
+      "bbox": [
+        27.47,
+        21.26,
+        5133.75,
+        3413.87
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 164,
+      "image_id": 54,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 17506106.01,
+      "bbox": [
+        31.08,
+        23.56,
+        5127.35,
+        3414.26
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 165,
+      "image_id": 55,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2889392.61,
+      "bbox": [
+        24.85,
+        11.39,
+        1744.56,
+        1656.23
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 166,
+      "image_id": 55,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2908616.98,
+      "bbox": [
+        21.86,
+        8.51,
+        1748.65,
+        1663.35
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 167,
+      "image_id": 56,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3450277.1,
+      "bbox": [
+        26.58,
+        13.98,
+        1950.4,
+        1769.01
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 168,
+      "image_id": 57,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1781121.99,
+      "bbox": [
+        14.62,
+        14.9,
+        1210.1,
+        1471.88
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 169,
+      "image_id": 57,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 80484.87,
+      "bbox": [
+        55.89,
+        479.55,
+        319.6,
+        251.83
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 170,
+      "image_id": 58,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 406955.25,
+      "bbox": [
+        734.19,
+        21.84,
+        882.46,
+        461.16
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 171,
+      "image_id": 58,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1469295.64,
+      "bbox": [
+        20.23,
+        20.39,
+        1607.65,
+        913.94
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 172,
+      "image_id": 58,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 339251.39,
+      "bbox": [
+        20.05,
+        94.7,
+        399.66,
+        848.85
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 173,
+      "image_id": 58,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 75595.76,
+      "bbox": [
+        1099.74,
+        76.27,
+        317.99,
+        237.73
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 174,
+      "image_id": 59,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1928798.59,
+      "bbox": [
+        41.43,
+        86.01,
+        1363.87,
+        1414.21
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 175,
+      "image_id": 59,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2641939.68,
+      "bbox": [
+        10.48,
+        10.31,
+        1755.36,
+        1505.07
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 176,
+      "image_id": 59,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2658074.85,
+      "bbox": [
+        9.64,
+        7.8,
+        1757.37,
+        1512.53
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 177,
+      "image_id": 59,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 115094.09,
+      "bbox": [
+        1421.4,
+        4.11,
+        351.25,
+        327.67
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 178,
+      "image_id": 60,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1253603.35,
+      "bbox": [
+        250.36,
+        38.87,
+        1104.01,
+        1135.5
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 179,
+      "image_id": 60,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 68392.52,
+      "bbox": [
+        14.82,
+        23.93,
+        261.96,
+        261.08
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 180,
+      "image_id": 61,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 8456062.14,
+      "bbox": [
+        52.72,
+        73.28,
+        2742.99,
+        3082.79
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 181,
+      "image_id": 61,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 8637883.97,
+      "bbox": [
+        42.97,
+        54.74,
+        2777.41,
+        3110.05
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 182,
+      "image_id": 61,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 7292217.15,
+      "bbox": [
+        155.81,
+        201.59,
+        2545.01,
+        2865.3
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 183,
+      "image_id": 62,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5895385.54,
+      "bbox": [
+        83.14,
+        332.54,
+        2302.84,
+        2560.05
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 184,
+      "image_id": 62,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 9163543.91,
+      "bbox": [
+        0.92,
+        48.5,
+        2975.08,
+        3080.1
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 185,
+      "image_id": 62,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 9266456.42,
+      "bbox": [
+        0.0,
+        26.49,
+        2975.54,
+        3114.21
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 186,
+      "image_id": 63,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2849542.67,
+      "bbox": [
+        11.79,
+        8.11,
+        1695.46,
+        1680.69
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 187,
+      "image_id": 64,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2134489.95,
+      "bbox": [
+        13.13,
+        201.46,
+        1347.94,
+        1583.52
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 188,
+      "image_id": 64,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2457499.34,
+      "bbox": [
+        1.13,
+        5.73,
+        1372.92,
+        1789.98
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 189,
+      "image_id": 64,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2456600.87,
+      "bbox": [
+        4.11,
+        1.53,
+        1367.46,
+        1796.47
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 190,
+      "image_id": 65,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 7576438.47,
+      "bbox": [
+        0.0,
+        1472.4,
+        2999.94,
+        2525.53
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 191,
+      "image_id": 66,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 6806605.72,
+      "bbox": [
+        226.16,
+        226.23,
+        5235.77,
+        1300.02
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 192,
+      "image_id": 67,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 38900.97,
+      "bbox": [
+        581.55,
+        92.11,
+        296.05,
+        131.4
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 193,
+      "image_id": 67,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 345845.24,
+      "bbox": [
+        1887.39,
+        1499.4,
+        566.69,
+        610.29
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 194,
+      "image_id": 68,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2325425.58,
+      "bbox": [
+        112.58,
+        142.67,
+        2053.9,
+        1132.2
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 195,
+      "image_id": 69,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2868696.21,
+      "bbox": [
+        0.0,
+        6.34,
+        2047.46,
+        1401.1
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 196,
+      "image_id": 69,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2875554.01,
+      "bbox": [
+        0.0,
+        3.5,
+        2047.43,
+        1404.47
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 197,
+      "image_id": 69,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1582749.85,
+      "bbox": [
+        4.39,
+        631.66,
+        2033.86,
+        778.2
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 198,
+      "image_id": 69,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 474211.26,
+      "bbox": [
+        0.16,
+        9.18,
+        494.48,
+        959.01
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 199,
+      "image_id": 69,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 484788.2,
+      "bbox": [
+        1020.08,
+        395.48,
+        923.67,
+        524.85
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 200,
+      "image_id": 69,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2054742.14,
+      "bbox": [
+        0.0,
+        400.26,
+        2047.29,
+        1003.64
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 201,
+      "image_id": 69,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 476310.92,
+      "bbox": [
+        0.59,
+        5.95,
+        494.36,
+        963.49
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 202,
+      "image_id": 70,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2389949.07,
+      "bbox": [
+        0.11,
+        365.55,
+        2047.89,
+        1167.03
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 203,
+      "image_id": 70,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2394785.1,
+      "bbox": [
+        0.0,
+        363.65,
+        2047.77,
+        1169.46
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 204,
+      "image_id": 70,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 33273.82,
+      "bbox": [
+        1590.44,
+        911.93,
+        169.41,
+        196.41
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 205,
+      "image_id": 71,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2738413.29,
+      "bbox": [
+        7.8,
+        5.25,
+        2028.83,
+        1349.75
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 206,
+      "image_id": 71,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 190256.39,
+      "bbox": [
+        1521.53,
+        970.41,
+        490.44,
+        387.93
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 207,
+      "image_id": 72,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 7752109.53,
+      "bbox": [
+        2.81,
+        18.66,
+        3261.19,
+        2377.08
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 208,
+      "image_id": 72,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 800217.47,
+      "bbox": [
+        2236.37,
+        1140.74,
+        848.38,
+        943.23
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 209,
+      "image_id": 73,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1931445.12,
+      "bbox": [
+        1492.39,
+        213.84,
+        1178.58,
+        1638.79
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 210,
+      "image_id": 73,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1970003.38,
+      "bbox": [
+        106.67,
+        208.69,
+        1202.96,
+        1637.63
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 211,
+      "image_id": 74,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 220956.83,
+      "bbox": [
+        0.6,
+        826.32,
+        522.95,
+        422.52
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 212,
+      "image_id": 74,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 66137.48,
+      "bbox": [
+        560.58,
+        690.2,
+        255.95,
+        258.4
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 213,
+      "image_id": 74,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1239293.55,
+      "bbox": [
+        1.83,
+        1.92,
+        962.76,
+        1287.23
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 214,
+      "image_id": 75,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4054615.87,
+      "bbox": [
+        298.82,
+        514.38,
+        2668.88,
+        1519.22
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 215,
+      "image_id": 75,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 3019932.95,
+      "bbox": [
+        675.03,
+        2.36,
+        2588.44,
+        1166.7
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 216,
+      "image_id": 75,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 6307358.13,
+      "bbox": [
+        259.3,
+        11.48,
+        2998.82,
+        2103.28
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 217,
+      "image_id": 75,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 3040367.7,
+      "bbox": [
+        674.82,
+        2.26,
+        2588.34,
+        1174.64
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 218,
+      "image_id": 76,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 17830423.69,
+      "bbox": [
+        14.69,
+        0.21,
+        3433.12,
+        5193.65
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 219,
+      "image_id": 77,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 17664142.19,
+      "bbox": [
+        0.58,
+        77.95,
+        3464.42,
+        5098.73
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 220,
+      "image_id": 78,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 17940922.91,
+      "bbox": [
+        6.47,
+        0.0,
+        3450.35,
+        5199.74
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 221,
+      "image_id": 78,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 1840519.35,
+      "bbox": [
+        735.91,
+        2181.29,
+        1439.12,
+        1278.92
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 222,
+      "image_id": 78,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1857849.0,
+      "bbox": [
+        729.85,
+        2180.38,
+        1450.47,
+        1280.86
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 223,
+      "image_id": 79,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2554919.3,
+      "bbox": [
+        233.71,
+        183.0,
+        2349.74,
+        1087.32
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 224,
+      "image_id": 79,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2573138.73,
+      "bbox": [
+        236.93,
+        182.59,
+        2347.84,
+        1095.96
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 225,
+      "image_id": 80,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5851591.12,
+      "bbox": [
+        701.97,
+        164.9,
+        2666.93,
+        2194.13
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 226,
+      "image_id": 80,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 9663590.08,
+      "bbox": [
+        361.49,
+        7.55,
+        3461.32,
+        2791.88
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 227,
+      "image_id": 81,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 6976355.0,
+      "bbox": [
+        538.45,
+        413.83,
+        2896.58,
+        2408.48
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 228,
+      "image_id": 81,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 10827029.98,
+      "bbox": [
+        184.82,
+        24.14,
+        3666.24,
+        2953.17
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 229,
+      "image_id": 81,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 1381991.41,
+      "bbox": [
+        2172.72,
+        784.41,
+        1287.07,
+        1073.75
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 230,
+      "image_id": 82,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1260314.52,
+      "bbox": [
+        6.31,
+        4.65,
+        1424.39,
+        884.81
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 231,
+      "image_id": 82,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1260937.24,
+      "bbox": [
+        6.9,
+        4.72,
+        1423.71,
+        885.67
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 232,
+      "image_id": 82,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 17268.59,
+      "bbox": [
+        33.07,
+        359.21,
+        129.44,
+        133.41
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 233,
+      "image_id": 83,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4781027.0,
+      "bbox": [
+        112.79,
+        74.94,
+        2392.2,
+        1998.59
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 234,
+      "image_id": 84,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 13945890.17,
+      "bbox": [
+        356.75,
+        19.21,
+        4341.89,
+        3211.94
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 235,
+      "image_id": 84,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 7520278.42,
+      "bbox": [
+        1009.71,
+        415.36,
+        3211.9,
+        2341.38
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 236,
+      "image_id": 85,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 7980643.97,
+      "bbox": [
+        0.28,
+        0.09,
+        3263.72,
+        2445.26
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 237,
+      "image_id": 85,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 293886.45,
+      "bbox": [
+        1250.98,
+        924.33,
+        610.09,
+        481.71
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 238,
+      "image_id": 86,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1610210.41,
+      "bbox": [
+        4.95,
+        2.01,
+        1746.47,
+        921.98
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 239,
+      "image_id": 86,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 150096.13,
+      "bbox": [
+        1051.0,
+        384.53,
+        401.23,
+        374.09
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 240,
+      "image_id": 86,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1609257.94,
+      "bbox": [
+        5.68,
+        2.28,
+        1744.68,
+        922.38
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 241,
+      "image_id": 86,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 101575.2,
+      "bbox": [
+        444.58,
+        465.89,
+        305.71,
+        332.26
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 242,
+      "image_id": 87,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5767141.93,
+      "bbox": [
+        1.84,
+        1.55,
+        2745.16,
+        2100.84
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 243,
+      "image_id": 87,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 5774449.54,
+      "bbox": [
+        1.25,
+        0.9,
+        2745.75,
+        2103.05
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 244,
+      "image_id": 88,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1581229.16,
+      "bbox": [
+        7.27,
+        6.19,
+        1586.56,
+        996.64
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 245,
+      "image_id": 89,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 12805575.24,
+      "bbox": [
+        13.53,
+        19.37,
+        4209.66,
+        3041.95
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 246,
+      "image_id": 90,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 300980.58,
+      "bbox": [
+        1158.99,
+        1097.38,
+        428.9,
+        701.75
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 247,
+      "image_id": 90,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 745027.27,
+      "bbox": [
+        1553.31,
+        964.49,
+        1006.44,
+        740.26
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 248,
+      "image_id": 91,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 597231.7,
+      "bbox": [
+        3057.55,
+        1335.57,
+        706.85,
+        844.92
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 249,
+      "image_id": 92,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 4423107.19,
+      "bbox": [
+        18.07,
+        0.0,
+        2260.32,
+        1956.85
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 250,
+      "image_id": 93,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1339668.44,
+      "bbox": [
+        1003.17,
+        1511.11,
+        946.0,
+        1416.14
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 251,
+      "image_id": 93,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 12846540.54,
+      "bbox": [
+        32.62,
+        14.97,
+        4310.37,
+        2980.38
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 252,
+      "image_id": 94,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 9384829.57,
+      "bbox": [
+        4.85,
+        19.36,
+        3205.07,
+        2928.12
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 253,
+      "image_id": 94,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 826421.96,
+      "bbox": [
+        841.45,
+        1805.36,
+        728.87,
+        1133.84
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 254,
+      "image_id": 94,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 841156.11,
+      "bbox": [
+        13.42,
+        1844.17,
+        782.58,
+        1074.85
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 255,
+      "image_id": 94,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 9404693.6,
+      "bbox": [
+        6.22,
+        15.87,
+        3205.57,
+        2933.86
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 256,
+      "image_id": 95,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 11011556.25,
+      "bbox": [
+        24.68,
+        18.21,
+        3883.01,
+        2835.83
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 257,
+      "image_id": 95,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1175496.49,
+      "bbox": [
+        2863.64,
+        1657.77,
+        1040.29,
+        1129.97
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 258,
+      "image_id": 95,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 11044783.83,
+      "bbox": [
+        21.46,
+        16.04,
+        3885.67,
+        2842.44
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 259,
+      "image_id": 96,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 18969540.53,
+      "bbox": [
+        199.73,
+        19.04,
+        5170.08,
+        3669.1
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 260,
+      "image_id": 96,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 19073994.09,
+      "bbox": [
+        180.69,
+        17.61,
+        5193.17,
+        3672.9
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 261,
+      "image_id": 97,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2003058.06,
+      "bbox": [
+        1620.57,
+        585.0,
+        1140.33,
+        1756.56
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 262,
+      "image_id": 97,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 19187560.29,
+      "bbox": [
+        38.22,
+        22.25,
+        5583.46,
+        3436.5
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 263,
+      "image_id": 98,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2266697.1,
+      "bbox": [
+        1292.64,
+        1101.88,
+        1670.78,
+        1356.67
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 264,
+      "image_id": 98,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 560566.37,
+      "bbox": [
+        148.33,
+        1619.75,
+        577.13,
+        971.3
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 265,
+      "image_id": 98,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 9805749.64,
+      "bbox": [
+        85.12,
+        51.75,
+        2966.54,
+        3305.45
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 266,
+      "image_id": 99,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 9942684.86,
+      "bbox": [
+        14.53,
+        96.38,
+        4212.77,
+        2360.13
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 267,
+      "image_id": 100,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1001285.21,
+      "bbox": [
+        69.37,
+        264.41,
+        2076.02,
+        482.31
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 268,
+      "image_id": 100,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1008776.41,
+      "bbox": [
+        69.63,
+        263.33,
+        2075.33,
+        486.08
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 269,
+      "image_id": 101,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3798690.53,
+      "bbox": [
+        110.84,
+        105.04,
+        2228.35,
+        1704.71
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 270,
+      "image_id": 101,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 174545.37,
+      "bbox": [
+        875.64,
+        938.97,
+        434.56,
+        401.66
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 271,
+      "image_id": 102,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 447886.86,
+      "bbox": [
+        152.41,
+        94.45,
+        776.88,
+        576.52
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 272,
+      "image_id": 102,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 459626.33,
+      "bbox": [
+        135.05,
+        93.16,
+        795.16,
+        578.03
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 273,
+      "image_id": 102,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 62989.39,
+      "bbox": [
+        396.38,
+        187.7,
+        255.39,
+        246.64
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 274,
+      "image_id": 102,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 63066.09,
+      "bbox": [
+        396.11,
+        187.6,
+        255.38,
+        246.95
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 275,
+      "image_id": 103,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 628838.4,
+      "bbox": [
+        81.61,
+        195.51,
+        1007.77,
+        623.99
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 276,
+      "image_id": 103,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 12753.94,
+      "bbox": [
+        369.14,
+        326.28,
+        107.61,
+        118.52
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 277,
+      "image_id": 103,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1133950.41,
+      "bbox": [
+        0.15,
+        5.17,
+        1234.85,
+        918.29
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 278,
+      "image_id": 104,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1988093.57,
+      "bbox": [
+        210.45,
+        0.34,
+        970.91,
+        2047.66
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 279,
+      "image_id": 105,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 8629768.92,
+      "bbox": [
+        747.11,
+        256.18,
+        3264.03,
+        2643.9
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 280,
+      "image_id": 106,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5405015.64,
+      "bbox": [
+        58.61,
+        35.93,
+        2375.57,
+        2275.25
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 281,
+      "image_id": 106,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 5452495.01,
+      "bbox": [
+        48.41,
+        32.02,
+        2392.82,
+        2278.69
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 282,
+      "image_id": 106,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 5462373.19,
+      "bbox": [
+        47.91,
+        29.35,
+        2392.64,
+        2282.99
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 283,
+      "image_id": 107,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5510121.06,
+      "bbox": [
+        107.12,
+        62.32,
+        2348.54,
+        2346.19
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 284,
+      "image_id": 107,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 5617573.35,
+      "bbox": [
+        98.65,
+        54.61,
+        2381.68,
+        2358.66
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 285,
+      "image_id": 107,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 52774.5,
+      "bbox": [
+        2387.4,
+        915.6,
+        107.37,
+        491.52
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 286,
+      "image_id": 108,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 11887103.18,
+      "bbox": [
+        0.79,
+        18.1,
+        3999.16,
+        2972.4
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 287,
+      "image_id": 108,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2579774.62,
+      "bbox": [
+        657.45,
+        848.28,
+        3000.68,
+        859.73
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 288,
+      "image_id": 109,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2696812.18,
+      "bbox": [
+        11.42,
+        17.28,
+        2023.95,
+        1332.45
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 289,
+      "image_id": 109,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1582322.2,
+      "bbox": [
+        25.16,
+        236.69,
+        1627.87,
+        972.02
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 290,
+      "image_id": 109,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 304661.23,
+      "bbox": [
+        523.97,
+        3.8,
+        790.24,
+        385.53
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 291,
+      "image_id": 109,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2283179.99,
+      "bbox": [
+        11.94,
+        206.86,
+        2015.27,
+        1132.94
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 292,
+      "image_id": 110,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 11389328.37,
+      "bbox": [
+        2.13,
+        0.0,
+        3797.81,
+        2998.92
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 293,
+      "image_id": 110,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 555781.47,
+      "bbox": [
+        0.72,
+        352.33,
+        596.87,
+        931.16
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 294,
+      "image_id": 110,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 324484.18,
+      "bbox": [
+        1578.19,
+        0.44,
+        1081.65,
+        299.99
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 295,
+      "image_id": 111,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5059058.85,
+      "bbox": [
+        259.75,
+        760.02,
+        3003.3,
+        1684.5
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 296,
+      "image_id": 111,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 259554.54,
+      "bbox": [
+        1707.7,
+        1801.86,
+        554.0,
+        468.51
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 297,
+      "image_id": 111,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 7970029.34,
+      "bbox": [
+        0.39,
+        4.01,
+        3263.61,
+        2442.09
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 298,
+      "image_id": 112,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 7986078.08,
+      "bbox": [
+        0.3,
+        0.0,
+        3263.7,
+        2446.94
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 299,
+      "image_id": 112,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 269177.53,
+      "bbox": [
+        130.47,
+        683.61,
+        484.76,
+        555.28
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 300,
+      "image_id": 113,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 7469836.47,
+      "bbox": [
+        178.0,
+        1654.71,
+        3171.73,
+        2355.13
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 301,
+      "image_id": 113,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 7539803.92,
+      "bbox": [
+        171.57,
+        1645.2,
+        3187.35,
+        2365.54
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 302,
+      "image_id": 113,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 22244913.55,
+      "bbox": [
+        23.9,
+        22.64,
+        5589.09,
+        3980.06
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 303,
+      "image_id": 114,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 962610.21,
+      "bbox": [
+        26.06,
+        133.2,
+        1378.15,
+        698.48
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 304,
+      "image_id": 114,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1393492.97,
+      "bbox": [
+        18.71,
+        33.52,
+        1430.5,
+        974.13
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 305,
+      "image_id": 115,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2004947.8,
+      "bbox": [
+        47.75,
+        39.13,
+        1403.74,
+        1428.29
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 306,
+      "image_id": 116,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1206275.51,
+      "bbox": [
+        3.15,
+        4.04,
+        1270.7,
+        949.3
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 307,
+      "image_id": 116,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1206179.19,
+      "bbox": [
+        3.56,
+        3.95,
+        1270.05,
+        949.71
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 308,
+      "image_id": 116,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 479267.74,
+      "bbox": [
+        231.86,
+        173.48,
+        931.63,
+        514.44
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 309,
+      "image_id": 116,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 54233.1,
+      "bbox": [
+        133.31,
+        555.12,
+        296.68,
+        182.8
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 310,
+      "image_id": 117,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 8526015.56,
+      "bbox": [
+        1.59,
+        24.88,
+        2395.85,
+        3558.66
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 311,
+      "image_id": 117,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 2976889.51,
+      "bbox": [
+        3.56,
+        6.23,
+        1842.26,
+        1615.89
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 312,
+      "image_id": 117,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 1736656.12,
+      "bbox": [
+        19.21,
+        2.66,
+        1822.84,
+        952.72
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 313,
+      "image_id": 117,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2992869.9,
+      "bbox": [
+        4.49,
+        8.28,
+        1848.9,
+        1618.73
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 314,
+      "image_id": 118,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 8520078.42,
+      "bbox": [
+        0.0,
+        10.36,
+        3591.0,
+        2372.62
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 315,
+      "image_id": 118,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 8476107.15,
+      "bbox": [
+        10.92,
+        10.45,
+        3570.18,
+        2374.14
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 316,
+      "image_id": 118,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4778734.34,
+      "bbox": [
+        9.14,
+        53.19,
+        2069.89,
+        2308.69
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 317,
+      "image_id": 118,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3416503.45,
+      "bbox": [
+        2027.83,
+        168.27,
+        1559.2,
+        2191.19
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 318,
+      "image_id": 119,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 8561676.19,
+      "bbox": [
+        0.0,
+        8.52,
+        3599.43,
+        2378.62
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 319,
+      "image_id": 119,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 8563904.21,
+      "bbox": [
+        0.32,
+        8.71,
+        3597.75,
+        2380.35
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 320,
+      "image_id": 120,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 8285896.98,
+      "bbox": [
+        0.0,
+        7.6,
+        3599.09,
+        2302.22
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 321,
+      "image_id": 120,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 8303360.74,
+      "bbox": [
+        0.0,
+        4.88,
+        3598.61,
+        2307.38
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 322,
+      "image_id": 121,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1184990.23,
+      "bbox": [
+        0.23,
+        28.91,
+        1279.77,
+        925.94
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 323,
+      "image_id": 121,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1048226.84,
+      "bbox": [
+        0.27,
+        135.52,
+        1279.73,
+        819.1
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 324,
+      "image_id": 121,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 95963.67,
+      "bbox": [
+        779.05,
+        0.5,
+        264.37,
+        362.99
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 325,
+      "image_id": 121,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 104492.68,
+      "bbox": [
+        540.79,
+        182.94,
+        237.3,
+        440.34
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 326,
+      "image_id": 122,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 14947671.13,
+      "bbox": [
+        17.49,
+        18.87,
+        4747.9,
+        3148.27
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 327,
+      "image_id": 122,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 1814362.68,
+      "bbox": [
+        987.23,
+        317.21,
+        1396.48,
+        1299.24
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 328,
+      "image_id": 122,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1840079.31,
+      "bbox": [
+        980.22,
+        314.88,
+        1411.84,
+        1303.32
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 329,
+      "image_id": 122,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 1838417.76,
+      "bbox": [
+        980.54,
+        313.25,
+        1406.26,
+        1307.31
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 330,
+      "image_id": 123,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2431826.85,
+      "bbox": [
+        47.92,
+        163.45,
+        1942.99,
+        1251.59
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 331,
+      "image_id": 123,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 371665.25,
+      "bbox": [
+        560.56,
+        53.24,
+        1442.24,
+        257.7
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 332,
+      "image_id": 123,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2281917.58,
+      "bbox": [
+        53.33,
+        227.02,
+        1927.8,
+        1183.69
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 333,
+      "image_id": 124,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1179080.98,
+      "bbox": [
+        49.64,
+        113.12,
+        808.11,
+        1459.06
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 334,
+      "image_id": 124,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1186757.03,
+      "bbox": [
+        50.11,
+        106.02,
+        809.25,
+        1466.49
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 335,
+      "image_id": 124,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 95947.32,
+      "bbox": [
+        482.47,
+        270.0,
+        353.15,
+        271.69
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 336,
+      "image_id": 124,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 77564.37,
+      "bbox": [
+        309.51,
+        959.42,
+        447.16,
+        173.46
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 337,
+      "image_id": 125,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1600935.82,
+      "bbox": [
+        307.28,
+        129.41,
+        972.12,
+        1646.85
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 338,
+      "image_id": 125,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1603605.57,
+      "bbox": [
+        307.16,
+        131.35,
+        974.54,
+        1645.5
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 339,
+      "image_id": 126,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2012444.36,
+      "bbox": [
+        62.79,
+        44.42,
+        2079.53,
+        967.74
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 340,
+      "image_id": 126,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2018337.74,
+      "bbox": [
+        62.0,
+        44.8,
+        2079.86,
+        970.42
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 341,
+      "image_id": 127,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 306419.94,
+      "bbox": [
+        0.07,
+        0.39,
+        462.87,
+        662.0
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 342,
+      "image_id": 127,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 209334.16,
+      "bbox": [
+        0.45,
+        606.21,
+        507.28,
+        412.66
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 343,
+      "image_id": 127,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1246146.35,
+      "bbox": [
+        0.0,
+        2.33,
+        967.55,
+        1287.94
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 344,
+      "image_id": 128,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5907433.29,
+      "bbox": [
+        0.0,
+        0.0,
+        2808.73,
+        2103.24
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 345,
+      "image_id": 128,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 5908029.53,
+      "bbox": [
+        0.0,
+        0.0,
+        2808.92,
+        2103.31
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 346,
+      "image_id": 129,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 143294.56,
+      "bbox": [
+        0.13,
+        468.09,
+        370.73,
+        386.52
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 347,
+      "image_id": 129,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 136499.26,
+      "bbox": [
+        611.22,
+        458.9,
+        353.79,
+        385.82
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 348,
+      "image_id": 129,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1669241.75,
+      "bbox": [
+        0.19,
+        1.37,
+        1599.81,
+        1043.4
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 349,
+      "image_id": 129,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1680208.5,
+      "bbox": [
+        0.03,
+        2.25,
+        1599.97,
+        1050.15
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 350,
+      "image_id": 130,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 460319.79,
+      "bbox": [
+        0.0,
+        0.0,
+        782.95,
+        587.93
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 351,
+      "image_id": 130,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 460266.96,
+      "bbox": [
+        0.02,
+        0.0,
+        782.98,
+        587.84
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 352,
+      "image_id": 131,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1388571.09,
+      "bbox": [
+        0.0,
+        8.74,
+        1599.81,
+        867.96
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 353,
+      "image_id": 131,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 104523.64,
+      "bbox": [
+        0.0,
+        0.42,
+        124.35,
+        840.56
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 354,
+      "image_id": 131,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 524430.27,
+      "bbox": [
+        102.16,
+        485.78,
+        1492.53,
+        351.37
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 355,
+      "image_id": 131,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 521289.22,
+      "bbox": [
+        102.43,
+        487.48,
+        1491.87,
+        349.42
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 356,
+      "image_id": 132,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1608862.57,
+      "bbox": [
+        126.54,
+        34.67,
+        1443.69,
+        1114.41
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 357,
+      "image_id": 133,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1867674.41,
+      "bbox": [
+        0.0,
+        16.58,
+        1599.05,
+        1167.99
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 358,
+      "image_id": 133,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 635327.73,
+      "bbox": [
+        2.65,
+        398.59,
+        1585.98,
+        400.59
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 359,
+      "image_id": 133,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 658564.96,
+      "bbox": [
+        3.24,
+        391.81,
+        1586.98,
+        414.98
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 360,
+      "image_id": 133,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 813887.33,
+      "bbox": [
+        2.25,
+        343.59,
+        1590.68,
+        511.66
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 361,
+      "image_id": 134,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5464193.11,
+      "bbox": [
+        71.47,
+        68.04,
+        3216.71,
+        1698.69
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 362,
+      "image_id": 134,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 5522295.91,
+      "bbox": [
+        74.35,
+        61.21,
+        3218.44,
+        1715.83
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 363,
+      "image_id": 135,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 748485.19,
+      "bbox": [
+        0.0,
+        6.18,
+        1387.96,
+        539.27
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 364,
+      "image_id": 135,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 755664.13,
+      "bbox": [
+        0.0,
+        4.34,
+        1387.66,
+        544.56
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 365,
+      "image_id": 135,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 390123.31,
+      "bbox": [
+        17.17,
+        6.04,
+        1369.19,
+        284.93
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 366,
+      "image_id": 135,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 87881.7,
+      "bbox": [
+        31.42,
+        237.39,
+        1328.12,
+        66.17
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 367,
+      "image_id": 136,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5022170.73,
+      "bbox": [
+        139.82,
+        253.61,
+        2758.01,
+        1820.94
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 368,
+      "image_id": 137,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4669161.5,
+      "bbox": [
+        194.68,
+        308.89,
+        2682.27,
+        1740.75
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 369,
+      "image_id": 137,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 4656657.69,
+      "bbox": [
+        198.38,
+        311.16,
+        2678.01,
+        1738.85
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 370,
+      "image_id": 138,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4558943.7,
+      "bbox": [
+        240.39,
+        261.67,
+        2663.37,
+        1711.72
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 371,
+      "image_id": 139,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4782510.38,
+      "bbox": [
+        143.44,
+        327.9,
+        2722.75,
+        1756.5
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 372,
+      "image_id": 139,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 4774416.13,
+      "bbox": [
+        145.37,
+        329.43,
+        2718.73,
+        1756.12
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 373,
+      "image_id": 140,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5933997.82,
+      "bbox": [
+        163.05,
+        52.28,
+        2802.85,
+        2117.13
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 374,
+      "image_id": 140,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3264923.74,
+      "bbox": [
+        458.48,
+        286.54,
+        2253.07,
+        1449.1
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 375,
+      "image_id": 140,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3193504.31,
+      "bbox": [
+        470.76,
+        299.62,
+        2235.69,
+        1428.42
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 376,
+      "image_id": 140,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 3198207.25,
+      "bbox": [
+        466.05,
+        297.41,
+        2240.19,
+        1427.65
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 377,
+      "image_id": 141,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4522643.88,
+      "bbox": [
+        267.83,
+        252.48,
+        2638.11,
+        1714.35
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 378,
+      "image_id": 142,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4542137.42,
+      "bbox": [
+        203.9,
+        371.92,
+        2645.33,
+        1717.04
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 379,
+      "image_id": 143,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5580810.14,
+      "bbox": [
+        162.57,
+        141.78,
+        2716.82,
+        2054.17
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 380,
+      "image_id": 143,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3165355.55,
+      "bbox": [
+        426.87,
+        390.51,
+        2198.53,
+        1439.76
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 381,
+      "image_id": 143,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 5624423.14,
+      "bbox": [
+        154.33,
+        139.06,
+        2734.67,
+        2056.71
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 382,
+      "image_id": 143,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3134442.79,
+      "bbox": [
+        430.18,
+        398.46,
+        2194.02,
+        1428.63
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 383,
+      "image_id": 143,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 13397.79,
+      "bbox": [
+        466.73,
+        1060.76,
+        108.3,
+        123.71
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 384,
+      "image_id": 143,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 3124743.2,
+      "bbox": [
+        429.48,
+        399.0,
+        2192.11,
+        1425.45
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 385,
+      "image_id": 144,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5600253.83,
+      "bbox": [
+        78.59,
+        218.04,
+        2860.6,
+        1957.72
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 386,
+      "image_id": 144,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 5694634.46,
+      "bbox": [
+        69.44,
+        208.1,
+        2879.35,
+        1977.75
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 387,
+      "image_id": 145,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5071783.86,
+      "bbox": [
+        78.06,
+        151.79,
+        2729.26,
+        1858.3
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 388,
+      "image_id": 145,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 2292905.85,
+      "bbox": [
+        751.96,
+        462.91,
+        1708.09,
+        1342.38
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 389,
+      "image_id": 146,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 12278789.42,
+      "bbox": [
+        0.0,
+        10.11,
+        4078.79,
+        3010.4
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 390,
+      "image_id": 146,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1926087.31,
+      "bbox": [
+        2050.3,
+        887.55,
+        1826.87,
+        1054.31
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 391,
+      "image_id": 146,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 525386.85,
+      "bbox": [
+        1407.07,
+        1020.95,
+        571.29,
+        919.65
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 392,
+      "image_id": 146,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 974363.08,
+      "bbox": [
+        1249.22,
+        60.55,
+        1153.42,
+        844.76
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 393,
+      "image_id": 146,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1937766.75,
+      "bbox": [
+        2051.45,
+        886.7,
+        1825.0,
+        1061.79
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 394,
+      "image_id": 146,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 2173550.31,
+      "bbox": [
+        107.63,
+        792.15,
+        1872.83,
+        1160.57
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 395,
+      "image_id": 147,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3555404.9,
+      "bbox": [
+        1072.38,
+        364.42,
+        2257.83,
+        1574.7
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 396,
+      "image_id": 147,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 11024109.53,
+      "bbox": [
+        175.5,
+        172.55,
+        3835.34,
+        2874.35
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 397,
+      "image_id": 147,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 11257240.1,
+      "bbox": [
+        157.72,
+        153.73,
+        3876.38,
+        2904.06
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 398,
+      "image_id": 147,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 12415158.43,
+      "bbox": [
+        1.2,
+        20.53,
+        4077.75,
+        3044.61
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 399,
+      "image_id": 148,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1763012.6,
+      "bbox": [
+        1983.07,
+        1134.35,
+        1088.77,
+        1619.27
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 400,
+      "image_id": 148,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 3334392.83,
+      "bbox": [
+        652.78,
+        345.76,
+        1972.01,
+        1690.86
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 401,
+      "image_id": 148,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3372815.86,
+      "bbox": [
+        649.63,
+        340.43,
+        1982.47,
+        1701.32
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 402,
+      "image_id": 148,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 3349934.69,
+      "bbox": [
+        653.81,
+        341.68,
+        1973.08,
+        1697.82
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 403,
+      "image_id": 148,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 6113431.23,
+      "bbox": [
+        635.52,
+        330.16,
+        2504.55,
+        2440.93
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 404,
+      "image_id": 149,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 209417.12,
+      "bbox": [
+        387.76,
+        284.84,
+        339.17,
+        617.44
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 405,
+      "image_id": 149,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 166855.8,
+      "bbox": [
+        842.06,
+        309.12,
+        311.88,
+        535.0
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 406,
+      "image_id": 149,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 168776.48,
+      "bbox": [
+        841.46,
+        308.1,
+        314.26,
+        537.06
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 407,
+      "image_id": 149,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 47099.17,
+      "bbox": [
+        420.42,
+        853.95,
+        136.46,
+        345.15
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 408,
+      "image_id": 149,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 211463.33,
+      "bbox": [
+        386.91,
+        284.63,
+        341.98,
+        618.35
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 409,
+      "image_id": 149,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 161134.84,
+      "bbox": [
+        1175.76,
+        9.53,
+        424.24,
+        379.82
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 410,
+      "image_id": 149,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 166596.05,
+      "bbox": [
+        842.3,
+        309.3,
+        311.61,
+        534.63
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 411,
+      "image_id": 150,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 686093.22,
+      "bbox": [
+        0.08,
+        4.16,
+        959.92,
+        714.74
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 412,
+      "image_id": 150,
+      "category_id": 3,
+      "segmentation": [],
+      "area": 56847.48,
+      "bbox": [
+        774.66,
+        0.72,
+        185.34,
+        306.72
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 413,
+      "image_id": 150,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 312346.9,
+      "bbox": [
+        138.83,
+        67.88,
+        655.64,
+        476.4
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 414,
+      "image_id": 150,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 156415.39,
+      "bbox": [
+        209.29,
+        159.5,
+        531.79,
+        294.13
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 415,
+      "image_id": 151,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1067879.39,
+      "bbox": [
+        71.11,
+        72.74,
+        1178.87,
+        905.85
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 416,
+      "image_id": 151,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 524381.19,
+      "bbox": [
+        76.02,
+        527.02,
+        1169.58,
+        448.35
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 417,
+      "image_id": 151,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 1078414.66,
+      "bbox": [
+        70.09,
+        70.66,
+        1182.2,
+        912.21
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 418,
+      "image_id": 151,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 522480.4,
+      "bbox": [
+        75.66,
+        73.54,
+        1169.2,
+        446.87
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 419,
+      "image_id": 151,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 7390.75,
+      "bbox": [
+        196.04,
+        884.26,
+        86.95,
+        85.0
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 420,
+      "image_id": 151,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 7278.74,
+      "bbox": [
+        192.43,
+        427.89,
+        86.9,
+        83.76
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 421,
+      "image_id": 152,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 1690828.7,
+      "bbox": [
+        18.66,
+        78.37,
+        1146.48,
+        1474.8
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 422,
+      "image_id": 152,
+      "category_id": 4,
+      "segmentation": [],
+      "area": 140504.52,
+      "bbox": [
+        284.09,
+        211.67,
+        620.11,
+        226.58
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 423,
+      "image_id": 152,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 69673.64,
+      "bbox": [
+        37.99,
+        17.75,
+        233.03,
+        298.99
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 424,
+      "image_id": 153,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2910767.72,
+      "bbox": [
+        62.18,
+        134.85,
+        3024.08,
+        962.53
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 425,
+      "image_id": 153,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 825820.61,
+      "bbox": [
+        1710.64,
+        351.6,
+        1143.21,
+        722.37
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 426,
+      "image_id": 154,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3823091.38,
+      "bbox": [
+        0.14,
+        1.48,
+        2319.26,
+        1648.41
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 427,
+      "image_id": 154,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 3835582.5,
+      "bbox": [
+        0.0,
+        2.32,
+        2319.17,
+        1653.86
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 428,
+      "image_id": 155,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 19519904.3,
+      "bbox": [
+        27.53,
+        9.85,
+        5407.7,
+        3609.65
+      ],
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "circuit board",
+      "supercategory": "electronics"
+    },
+    {
+      "id": 2,
+      "name": "microchip",
+      "supercategory": "electronics"
+    },
+    {
+      "id": 3,
+      "name": "capacitor",
+      "supercategory": "electronics"
+    },
+    {
+      "id": 4,
+      "name": "resistor",
+      "supercategory": "electronics"
+    },
+    {
+      "id": 5,
+      "name": "connector",
+      "supercategory": "electronics"
+    }
+  ]
+}

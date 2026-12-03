@@ -1,0 +1,285 @@
+================================================================================
+LOCAL VERIFICATION QUERY 1: Scenario 1 (Bounding Box Area & Anomaly Audit): Analyze the COCO annotations to identify suspiciously small bounding boxes (< 1024 px^2 or < 0.5% of image area), check for out-of-bounds boxes, and inspect the smallest annotated image in detail.
+TOP RETRIEVED CHUNKS: [{"chunk_id": "coco_global_summary", "score": 0.7609}, {"chunk_id": "coco_category_5", "score": 0.5567}, {"chunk_id": "coco_category_4", "score": 0.5353}, {"chunk_id": "coco_category_3", "score": 0.4656}]
+TOOL compute_bbox_area_audit:
+{
+  "total_annotations": 428,
+  "thresholds": {
+    "small_area_px_threshold": 1024.0,
+    "small_rel_area_threshold_pct": 0.5
+  },
+  "global_area_px_stats": {
+    "min": 7278.74,
+    "p10": 166777.88,
+    "median": 1953885.07,
+    "mean": 3548301.28,
+    "p90": 9390788.78,
+    "max": 22526662.29
+  },
+  "suspiciously_small_count": 4,
+  "suspiciously_small_pct": 0.93,
+  "small_boxes_by_category": {
+    "capacitor": {
+      "small_count": 0,
+      "total_count": 52,
+      "small_pct": 0.0
+    },
+    "circuit board": {
+      "small_count": 0,
+      "total_count": 201,
+      "small_pct": 0.0
+    },
+    "connector": {
+      "small_count": 4,
+      "total_count": 24,
+      "small_pct": 16.67
+    },
+    "microchip": {
+      "small_count": 0,
+      "total_count": 131,
+      "small_pct": 0.0
+    },
+    "resistor": {
+      "small_count": 0,
+      "total_count": 20,
+      "small_pct": 0.0
+    }
+  },
+  "smallest_examples": [
+    {
+      "ann_id": 420,
+      "image_id": 151,
+      "file_name": "pcb_0151.jpg",
+      "category": "connector",
+      "bbox": [
+        192.43,
+        427.89,
+        86.9,
+        83.76
+      ],
+      "area_px": 7278.74,
+      "relative_area_pct": 0.4766
+    },
+    {
+      "ann_id": 419,
+      "image_id": 151,
+      "file_name": "pcb_0151.jpg",
+      "category": "connector",
+      "bbox": [
+        196.04,
+        884.26,
+        86.95,
+        85.0
+      ],
+      "area_px": 7390.75,
+      "relative_area_pct": 0.4839
+    },
+    {
+      "ann_id": 383,
+      "image_id": 143,
+      "file_name": "pcb_0143.jpg",
+      "category": "connector",
+      "bbox": [
+        466.73,
+        1060.76,
+        108.3,
+        123.71
+      ],
+      "area_px": 13397.79,
+      "relative_area_pct": 0.1893
+    },
+    {
+      "ann_id": 107,
+      "image_id": 36,
+      "file_name": "pcb_0036.jpg",
+      "category": "connector",
+      "bbox": [
+        1411.26,
+        395.34,
+        82.79,
+        169.87
+      ],
+      "area_px": 14063.54,
+      "relative_area_pct": 0.4786
+    }
+  ],
+  "out_of_bounds_count": 0,
+  "bbox_area_mismatch_count": 0
+}
+TOOL inspect_image_annotations(image_id=151):
+{
+  "image_id": 151,
+  "file_name": "pcb_0151.jpg",
+  "width": 1320,
+  "height": 1157,
+  "num_annotations": 6,
+  "annotations": [
+    {
+      "ann_id": 415,
+      "category": "circuit board",
+      "bbox_xywh": [
+        71.11,
+        72.74,
+        1178.87,
+        905.85
+      ],
+      "area_px": 1067879.39,
+      "relative_area_pct": 69.9222,
+      "aspect_ratio_w_over_h": 1.301
+    },
+    {
+      "ann_id": 416,
+      "category": "circuit board",
+      "bbox_xywh": [
+        76.02,
+        527.02,
+        1169.58,
+        448.35
+      ],
+      "area_px": 524381.19,
+      "relative_area_pct": 34.3352,
+      "aspect_ratio_w_over_h": 2.609
+    },
+    {
+      "ann_id": 417,
+      "category": "microchip",
+      "bbox_xywh": [
+        70.09,
+        70.66,
+        1182.2,
+        912.21
+      ],
+      "area_px": 1078414.66,
+      "relative_area_pct": 70.612,
+      "aspect_ratio_w_over_h": 1.296
+    },
+    {
+      "ann_id": 418,
+      "category": "circuit board",
+      "bbox_xywh": [
+        75.66,
+        73.54,
+        1169.2,
+        446.87
+      ],
+      "area_px": 522480.4,
+      "relative_area_pct": 34.2108,
+      "aspect_ratio_w_over_h": 2.616
+    },
+    {
+      "ann_id": 419,
+      "category": "connector",
+      "bbox_xywh": [
+        196.04,
+        884.26,
+        86.95,
+        85.0
+      ],
+      "area_px": 7390.75,
+      "relative_area_pct": 0.4839,
+      "aspect_ratio_w_over_h": 1.023
+    },
+    {
+      "ann_id": 420,
+      "category": "connector",
+      "bbox_xywh": [
+        192.43,
+        427.89,
+        86.9,
+        83.76
+      ],
+      "area_px": 7278.74,
+      "relative_area_pct": 0.4766,
+      "aspect_ratio_w_over_h": 1.037
+    }
+  ]
+}
+================================================================================
+LOCAL VERIFICATION QUERY 2: Scenario 2 (Class Imbalance Audit): Evaluate the dataset's class distribution and imbalance severity across all circuit board component categories, and recommend concrete sampling or loss-weighting adjustments.
+TOP RETRIEVED CHUNKS: [{"chunk_id": "coco_category_1", "score": 0.6926}, {"chunk_id": "coco_category_5", "score": 0.5914}, {"chunk_id": "coco_category_4", "score": 0.5594}, {"chunk_id": "coco_images_61_65", "score": 0.5305}]
+TOOL analyze_class_imbalance:
+{
+  "total_images": 155,
+  "annotated_images": 155,
+  "unannotated_images": 0,
+  "total_annotations": 428,
+  "imbalance_ratio_max_over_min": 10.05,
+  "normalized_shannon_entropy": 0.7941,
+  "severity": "HIGH",
+  "per_class_distribution": [
+    {
+      "category_id": 1,
+      "category_name": "circuit board",
+      "annotation_count": 201,
+      "share_pct": 46.96,
+      "images_containing_class": 150,
+      "image_coverage_pct": 96.77
+    },
+    {
+      "category_id": 2,
+      "category_name": "microchip",
+      "annotation_count": 131,
+      "share_pct": 30.61,
+      "images_containing_class": 108,
+      "image_coverage_pct": 69.68
+    },
+    {
+      "category_id": 3,
+      "category_name": "capacitor",
+      "annotation_count": 52,
+      "share_pct": 12.15,
+      "images_containing_class": 43,
+      "image_coverage_pct": 27.74
+    },
+    {
+      "category_id": 4,
+      "category_name": "resistor",
+      "annotation_count": 20,
+      "share_pct": 4.67,
+      "images_containing_class": 19,
+      "image_coverage_pct": 12.26
+    },
+    {
+      "category_id": 5,
+      "category_name": "connector",
+      "annotation_count": 24,
+      "share_pct": 5.61,
+      "images_containing_class": 22,
+      "image_coverage_pct": 14.19
+    }
+  ]
+}
+================================================================================
+LOCAL VERIFICATION QUERY 3: Scenario 3 (Dataset Health vs Training Convergence): Correlate the dataset's class imbalance and small-box characteristics with the Phase 2 PyTorch training metrics log (loss convergence, validation IoU, classification accuracy, LR schedule, and early stopping).
+TOP RETRIEVED CHUNKS: [{"chunk_id": "train_end_summary", "score": 0.8503}, {"chunk_id": "train_config", "score": 0.4746}, {"chunk_id": "train_epochs_5_8", "score": 0.3559}, {"chunk_id": "train_epochs_1_4", "score": 0.3151}]
+TOOL analyze_training_metrics:
+{
+  "model": "PCBResidualFPNDetector",
+  "num_parameters": 2496682,
+  "epochs_completed": 10,
+  "initial_epoch": {
+    "epoch": 1,
+    "train_total_loss": 8.9192,
+    "val_total_loss": 7.2297,
+    "val_mean_iou": 0.0,
+    "val_cls_acc": 0.0
+  },
+  "best_epoch": {
+    "epoch": 10,
+    "val_total_loss": 5.2496,
+    "val_mean_iou": 0.4067,
+    "val_cls_acc": 0.411,
+    "val_precision_50": 0.5385,
+    "val_recall_50": 0.1628
+  },
+  "final_epoch": {
+    "epoch": 10,
+    "train_total_loss": 4.5221,
+    "val_total_loss": 5.2496,
+    "val_mean_iou": 0.4067,
+    "val_cls_acc": 0.411,
+    "learning_rate": 1e-06
+  },
+  "generalization_gap_val_minus_train": 0.7275,
+  "stopped_early": false
+}

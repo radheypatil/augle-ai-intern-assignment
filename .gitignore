@@ -1,0 +1,20 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets / environment files (never commit API keys)
+.env
+*.env
+
+# Browser / Playwright debug logs
+debug.log
+
+# Large raw scraped images (reproducible via collect_and_annotate.py)
+data/images/
+
+# Large model checkpoints, TensorBoard event binaries, and vector store binaries
+outputs/checkpoints/
+outputs/tensorboard/
+outputs/vector_store/
